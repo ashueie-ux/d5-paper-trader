@@ -1,0 +1,173 @@
+{
+  "strategy": "D5",
+  "direction": "long_only",
+  "units": "decimal returns and weight fractions, trading sessions",
+  "decision": "daily_close",
+  "execution_reference": "next_trading_open",
+  "universe": {
+    "refresh_months": [
+      1,
+      7
+    ],
+    "refresh_on": "first_trading_session",
+    "rank": "median_close_times_volume_descending",
+    "previous_market_sessions": 126,
+    "missing_turnover": 0,
+    "top_n": 500
+  },
+  "breakout": {
+    "H": "max(high of preceding 250 stock sessions)",
+    "all": [
+      "close > H",
+      "volume >= 2 * mean(volume of preceding 50 stock sessions)",
+      "trend"
+    ]
+  },
+  "trend": [
+    "close > EMA200",
+    "EMA50 > EMA200",
+    "EMA200 > EMA200_20_sessions_ago"
+  ],
+  "ema_seed": "initial_simple_mean",
+  "retest": {
+    "sessions_after_breakout": [
+      1,
+      30
+    ],
+    "cancel_if": "close < 0.97 * H",
+    "first_match": "low <= 1.03 * H and close >= H",
+    "consume_on_first_match": true,
+    "require": [
+      "trend",
+      "current_member",
+      "breadth > 0.50",
+      "index_gate",
+      "group_filter"
+    ]
+  },
+  "breadth": "fraction above EMA200 among current members trading today with valid EMA200",
+  "index": "Nifty 500 price index",
+  "index_gate": "index_close > short_SMA or index_close > long_SMA",
+  "metrics": {
+    "R63": "close / close_63_sessions_ago - 1",
+    "R126": "close / close_126_sessions_ago - 1",
+    "mean_return": "(R63 + R126) / 2",
+    "volatility": "max(0.005, sample_standard_deviation(last 63 daily simple returns))",
+    "score": "mean_return / volatility"
+  },
+  "groups": {
+    "A": {
+      "weight": 0.05,
+      "filter": {
+        "metric": "mean_return",
+        "operator": ">",
+        "value": 0.3
+      },
+      "rank": "score",
+      "index_sma": [
+        15,
+        175
+      ],
+      "slots": 8,
+      "budget_numerator": 0.8,
+      "budget_denominator": 8,
+      "trail": 0.25
+    },
+    "B": {
+      "weight": 0.2,
+      "filter": {
+        "metric": "score",
+        "operator": ">",
+        "value": 16.0
+      },
+      "rank": "score",
+      "index_sma": [
+        15,
+        175
+      ],
+      "slots": 8,
+      "budget_numerator": 1.0,
+      "budget_denominator": 8,
+      "trail": 0.225
+    },
+    "C": {
+      "weight": 0.15,
+      "filter": {
+        "metric": "score",
+        "operator": ">",
+        "value": 18.0
+      },
+      "rank": "R126",
+      "index_sma": [
+        35,
+        160
+      ],
+      "slots": 5,
+      "budget_numerator": 1.0,
+      "budget_denominator": 5,
+      "trail": 0.18
+    },
+    "D": {
+      "weight": 0.15,
+      "filter": {
+        "metric": "volatility",
+        "operator": "<=",
+        "value": 0.0275
+      },
+      "rank": "score",
+      "index_sma": [
+        60,
+        135
+      ],
+      "slots": 6,
+      "budget_numerator": 0.9,
+      "budget_denominator": 6,
+      "trail": 0.25
+    },
+    "E": {
+      "weight": 0.45,
+      "filter": {
+        "metric": "volatility",
+        "operator": "<=",
+        "value": 0.025
+      },
+      "rank": "R126",
+      "index_sma": [
+        60,
+        90
+      ],
+      "slots": 14,
+      "budget_numerator": 1.0,
+      "budget_denominator": 14,
+      "trail": 0.275
+    }
+  },
+  "ranking": "descending within group, symbol ascending for ties",
+  "sizing": {
+    "budget": "min(available_group_cash, previous_close_group_equity * budget_numerator / budget_denominator)",
+    "whole_shares": "floor(budget / all_in_unit_cost)",
+    "rebalance": false,
+    "separate_cash": true,
+    "allow_same_symbol_across_groups": true,
+    "leverage": false,
+    "add_to_position": false
+  },
+  "exit": {
+    "peak": "max(entry_open, highest close since entry)",
+    "any": [
+      "close < EMA200",
+      "close <= peak * (1 - trail)",
+      "index_close <= short_SMA and index_close <= long_SMA"
+    ],
+    "market_exit_scope": "all positions in affected group",
+    "fixed_profit_target": null
+  },
+  "priority": [
+    "pending sales",
+    "new exits",
+    "ranked entries"
+  ],
+  "unavailable_buy": "skip",
+  "unavailable_sell": "carry to next tradable open",
+  "same_day_group_reentry": false
+}

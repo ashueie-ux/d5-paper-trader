@@ -1,0 +1,21 @@
+{
+  "jobs": {
+    "open": {"name": "Opening check", "days": [1, 2, 3, 4, 5], "ist": [9, 38]},
+    "midday": {"name": "Midday watch", "days": [1, 2, 3, 4, 5], "ist": [13, 4]},
+    "evening": {"name": "Evening run", "days": [1, 2, 3, 4, 5], "ist": [19, 8]},
+    "improve": {"name": "Monthly improvement", "date": 4, "ist": [11, 26]}
+  },
+  "agents": [
+    {"id": "collector", "name": "Data Collector", "job": "evening", "by": "Python", "does": "Downloads NSE's official daily prices, index closes and corporate actions"},
+    {"id": "auditor", "name": "Data Auditor", "job": "evening", "by": "Claude + Python", "does": "Checks prices against the NSE connector and explains odd jumps. Bad data stops the run"},
+    {"id": "universe", "name": "Universe Keeper", "job": "evening", "by": "Python", "does": "Keeps the 500 most traded stocks. Refreshes every January and July"},
+    {"id": "market", "name": "Market Reader", "job": "evening", "by": "Python", "does": "Measures breadth and the Nifty 500 gate for each group"},
+    {"id": "scout", "name": "Breakout Scout", "job": "evening", "by": "Python", "does": "Finds closes above the 250-session high on double volume"},
+    {"id": "hunter", "name": "Retest Hunter", "job": "evening", "by": "Python", "does": "Follows each breakout for 30 sessions and ranks the first retests"},
+    {"id": "guard", "name": "Exit Guard", "job": "evening", "by": "Python", "does": "Checks trend, trailing and market exits on every holding"},
+    {"id": "trader", "name": "Paper Trader", "job": "evening", "by": "Python", "does": "Fills orders at the official open and sizes the next ones"},
+    {"id": "reporter", "name": "Reporter", "job": "evening", "by": "Claude + Python", "does": "Updates this page and emails the owner"},
+    {"id": "watcher", "name": "Live Watcher", "job": "open", "by": "Claude", "does": "Reads live prices from the NSE connector, or Groww if that fails, after the open and at midday"},
+    {"id": "improver", "name": "Improver", "job": "improve", "by": "Claude", "does": "Reviews results, tests one change at a time on a separate paper book, proposes new agents"}
+  ]
+}

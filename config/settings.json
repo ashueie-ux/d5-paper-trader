@@ -1,0 +1,9 @@
+{
+  "capital": 1000000,
+  "start_after": "2026-12-28",
+  "cost_per_side": 0.003,
+  "cost_note": "Assumed taxes, exchange charges, brokerage and slippage, charged on every buy and every sale",
+  "max_challengers": 3,
+  "repo": "ashueie-ux/d5-paper-trader",
+  "url": "https://ashueie-ux.github.io/d5-paper-trader/"
+}

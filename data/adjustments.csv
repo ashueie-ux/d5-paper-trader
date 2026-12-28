@@ -1,0 +1,1054 @@
+symbol,date,factor,kind,source
+KSERASERA,2020-01-10,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-10,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-10,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-13,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-01-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-13,0.5,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-01-14,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-14,2.0,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-01-14,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-14,0.5,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-01-15,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SIS,2020-01-15,0.5,split,NSE: FV SPLT FRM RS10 TO RS5
+SMPL,2020-01-15,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-01-15,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-01-16,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-01-16,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-01-16,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-16,2.0,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-17,2.0,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-01-17,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-17,2.0,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-01-20,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-01-20,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-20,0.5,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-01-20,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-01-21,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-21,0.5,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-21,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-01-21,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUVEN,2020-01-21,0.0504229557140487,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-21,2.0,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-01-22,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-01-22,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-23,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-23,0.5,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-24,2.0,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-27,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-27,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-27,0.5,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-01-28,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-28,0.5,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-28,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-28,0.5,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-29,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-01-30,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-30,0.5,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-01-31,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-01-31,0.5,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-01-31,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-01-31,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-01-31,0.5,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-01,0.5,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-01,2.0,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-02-03,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-03,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-02-03,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-03,2.0,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-02-04,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-02-04,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-04,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-04,2.0,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-04,0.5,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-02-05,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-02-05,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-02-05,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-05,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VINATIORGA,2020-02-05,0.5,split,NSE: FV SPLT FRM RS 2 TO RS 1
+VISESHINFO,2020-02-05,0.5,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-02-06,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-06,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-06,2.0,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-02-07,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-02-10,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-10,0.5,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-11,2.0,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-11,0.5,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-12,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-02-12,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-12,2.0,gap,"jump beyond price bands, cause not checked"
+ARCHIDPLY,2020-02-13,0.7648953301127214,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-02-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-02-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-13,2.0,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-13,2.0,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-02-14,0.5,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-14,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-02-14,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-14,2.0,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-14,0.5,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-02-17,0.5,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-17,0.5,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-02-18,0.5,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-02-19,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-19,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-02-19,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-19,0.5,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-19,0.5,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-02-20,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-20,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-20,0.5,gap,"jump beyond price bands, cause not checked"
+MVL,2020-02-24,0.5,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-24,2.0,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-24,0.5,gap,"jump beyond price bands, cause not checked"
+METKORE,2020-02-25,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-02-26,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-26,2.0,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-02-27,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-02-27,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-02-27,0.5,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-02-27,2.0,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-02-27,0.5,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-02-28,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-03-02,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-03-02,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2020-03-02,0.5,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-03-03,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-03,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-03-04,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-04,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+TATACHEM,2020-03-04,0.4348126164676651,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-05,0.5,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-03-05,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BORORENEW,2020-03-06,0.2515889830508474,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-06,0.5,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-03-06,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-09,0.5,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-03-11,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-11,2.0,gap,"jump beyond price bands, cause not checked"
+RADIOCITY,2020-03-12,0.8,split,NSE: BONUS 1:4
+SUJANAUNI,2020-03-12,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-03-13,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-13,2.0,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-03-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VIVIDHA,2020-03-13,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-03-16,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-03-16,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-16,2.0,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-16,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-16,2.0,gap,"jump beyond price bands, cause not checked"
+WEIZMANIND,2020-03-16,0.5995717344753747,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-17,2.0,gap,"jump beyond price bands, cause not checked"
+KTKBANK,2020-03-17,0.9090909090909092,split,NSE: BONUS 1:10
+RAMSARUP,2020-03-17,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+BANCOINDIA,2020-03-18,0.7831444061113849,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-03-18,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-03-18,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-03-18,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-18,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UNITY,2020-03-18,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-18,2.0,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-03-19,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-19,0.5,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-03-19,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-19,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UNITY,2020-03-19,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+VIVIDHA,2020-03-19,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+ATNINTER,2020-03-20,0.5,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-20,0.5,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-03-20,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-03-20,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-20,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-20,2.0,gap,"jump beyond price bands, cause not checked"
+CLCIND,2020-03-23,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-03-23,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-23,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-23,2.0,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-03-24,0.5,gap,"jump beyond price bands, cause not checked"
+CLCIND,2020-03-24,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-24,2.0,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-03-25,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-03-25,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-25,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-25,0.5,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2020-03-27,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+GOENKA,2020-03-27,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KGL,2020-03-27,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-03-27,2.0,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-03-30,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UNITY,2020-03-30,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-30,0.5,gap,"jump beyond price bands, cause not checked"
+WINSOME,2020-03-30,0.5,gap,"jump beyond price bands, cause not checked"
+ATNINTER,2020-03-31,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+FCSSOFT,2020-03-31,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-03-31,2.0,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-04-01,0.5,gap,"jump beyond price bands, cause not checked"
+UNITY,2020-04-01,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+IRCON,2020-04-03,0.2,split,NSE: FV SPLT FRM RS10TO RS2
+KSERASERA,2020-04-03,0.5,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-04-03,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-04-03,2.0,gap,"jump beyond price bands, cause not checked"
+VIVIDHA,2020-04-03,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-04-07,2.0,gap,"jump beyond price bands, cause not checked"
+UNITY,2020-04-07,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-04-08,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-04-08,2.0,gap,"jump beyond price bands, cause not checked"
+BSELINFRA,2020-04-13,0.75,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-13,2.0,gap,"jump beyond price bands, cause not checked"
+NATNLSTEEL,2020-04-13,0.5238095238095238,gap,"jump beyond price bands, cause not checked"
+TECHIN,2020-04-13,0.6440677966101694,gap,"jump beyond price bands, cause not checked"
+ATNINTER,2020-04-15,1.6666666666666667,gap,"jump beyond price bands, cause not checked"
+BKMINDST,2020-04-15,0.6923076923076923,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-15,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-04-15,2.0,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-04-15,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+ZENITHSTL,2020-04-15,0.7272727272727273,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-16,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-04-16,0.5,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-04-16,2.0,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-04-17,0.5,gap,"jump beyond price bands, cause not checked"
+WINSOME,2020-04-20,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-21,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-22,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-04-23,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-24,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+WINSOME,2020-04-27,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-28,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-04-28,2.0,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-29,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+SUJANAUNI,2020-04-29,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-04-30,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-05-04,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-05-04,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-05-05,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-05-06,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-05-11,0.5,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-05-13,2.0,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-05-14,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-05-15,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+UVSL,2020-05-18,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-05-21,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-05-26,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-05-26,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-05-27,2.0,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-06-01,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-06-01,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-06-01,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+MOTOGENFIN,2020-06-19,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+DHARAN,2020-07-02,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+WINSOME,2020-07-06,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+ANKITMETAL,2020-07-13,1.625,gap,"jump beyond price bands, cause not checked"
+BURNPUR,2020-07-13,2.3125,gap,"jump beyond price bands, cause not checked"
+EASTSILK,2020-07-13,1.5384615384615383,gap,"jump beyond price bands, cause not checked"
+EUROMULTI,2020-07-13,2.111111111111111,gap,"jump beyond price bands, cause not checked"
+GLOBOFFS,2020-07-13,1.457142857142857,gap,"jump beyond price bands, cause not checked"
+INTEGRA,2020-07-13,1.9,gap,"jump beyond price bands, cause not checked"
+KAUSHALYA,2020-07-13,1.5555555555555554,gap,"jump beyond price bands, cause not checked"
+NATNLSTEEL,2020-07-13,3.136363636363636,gap,"jump beyond price bands, cause not checked"
+NEUEON,2020-07-13,2.428571428571429,gap,"jump beyond price bands, cause not checked"
+OMKARCHEM,2020-07-13,1.7543859649122806,gap,"jump beyond price bands, cause not checked"
+PROSEED,2020-07-13,2.0,gap,"jump beyond price bands, cause not checked"
+TECHIN,2020-07-13,1.9459459459459456,gap,"jump beyond price bands, cause not checked"
+TFL,2020-07-13,1.4545454545454546,gap,"jump beyond price bands, cause not checked"
+TGBHOTELS,2020-07-13,1.5777777777777775,gap,"jump beyond price bands, cause not checked"
+ZICOM,2020-07-13,2.888888888888889,gap,"jump beyond price bands, cause not checked"
+KUANTUM,2020-07-14,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SUDARCOLOR,2020-07-16,0.7154269483401385,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-07-20,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+M&MFIN,2020-07-22,0.5923650724001756,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-07-27,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-08-03,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-08-03,0.5,gap,"jump beyond price bands, cause not checked"
+CCCL,2020-08-05,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-08-10,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-08-13,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-08-14,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-08-19,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+PRIVISCL,2020-08-21,0.7695677570093459,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-08-24,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+EICHERMOT,2020-08-24,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SMPL,2020-08-24,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-08-31,0.5,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-08-31,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-09-03,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-09-07,0.5,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-09-08,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-09-10,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-09-11,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-09-14,2.0,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2020-09-16,0.5,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-09-16,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAMSARUP,2020-09-16,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+ELGIEQUIP,2020-09-24,0.5,split,NSE: BONUS 1:1
+COHANCE,2020-09-25,0.5,split,NSE: BONUS 1:1
+TREJHARA,2020-09-28,1.5630630630630633,gap,"jump beyond price bands, cause not checked"
+LAURUSLABS,2020-09-29,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+RAJRAYON,2020-09-29,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+AARTIDRUGS,2020-09-30,0.25,split,NSE: BONUS 3:1
+GAEL,2020-10-01,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+CCCL,2020-10-05,0.6,gap,"jump beyond price bands, cause not checked"
+SAGARDEEP,2020-10-05,0.6666666666666666,split,NSE: BONUS 1:2
+ANANTRAJ,2020-10-06,0.5351724137931034,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-07,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SHRENIK,2020-10-08,0.1666666666666666,split,NSE: BONUS 2:1 and FVSPLT FRM RS 2 TO RE 1
+SMPL,2020-10-08,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-09,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-10-12,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+MAHESHWARI,2020-10-13,0.5,split,NSE: BONUS 1:1
+RAJRAYON,2020-10-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-10-14,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-14,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SDBL,2020-10-15,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+SMPL,2020-10-15,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-16,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-10-19,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-10-20,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-21,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-23,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-26,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-10-28,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-10-30,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-10-30,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-11-02,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-11-03,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-11-04,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+DEEPENR,2020-11-10,0.6462976276060389,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-11-13,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2020-11-13,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-11-17,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2020-11-19,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-11-23,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+HATSUN,2020-12-09,0.75,split,NSE: BONUS 1:3
+RAJRAYON,2020-12-09,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+APLAPOLLO,2020-12-15,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SMPL,2020-12-15,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+VISHAL,2020-12-16,0.6666666666666666,split,NSE: BONUS 1:2
+SMPL,2020-12-18,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-12-21,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+AURUM,2020-12-23,0.0123776188302135,gap,"jump beyond price bands, cause not checked"
+SMPL,2020-12-24,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+VALIANTORG,2020-12-24,0.5,split,NSE: BONUS 1:1
+PILANIINVS,2020-12-31,0.7142857142857143,split,NSE: BONUS 2:5
+SMPL,2021-01-04,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+ALPSINDUS,2021-01-11,1.48,gap,"jump beyond price bands, cause not checked"
+PRADIP,2021-01-11,1.5384615384615383,gap,"jump beyond price bands, cause not checked"
+SABEVENTS,2021-01-11,0.7586206896551725,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2021-01-14,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2021-01-18,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RAJRAYON,2021-01-27,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2021-02-01,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KNRCON,2021-02-03,0.5,split,NSE: BONUS 1:1
+BASML,2021-02-12,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+MARINE,2021-02-18,0.2,split,NSE: FV SPLT FRM RS10 TO RS2
+KSERASERA,2021-03-01,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2021-03-01,2.0,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2021-03-08,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2021-03-15,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2021-03-15,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2021-03-17,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+ASTRAL,2021-03-18,0.75,split,NSE: BONUS 1:3
+CCAVENUE,2021-03-18,0.5,split,NSE: BONUS 1:1
+DIXON,2021-03-18,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+KSERASERA,2021-03-22,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2021-03-26,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+GFLLIMITED,2021-03-26,0.7844946931241348,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2021-03-30,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2021-03-30,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2021-04-05,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2021-04-05,0.5,gap,"jump beyond price bands, cause not checked"
+LIBAS,2021-04-06,0.8333333333333334,split,NSE: BONUS 1:5
+DCMFINSERV,2021-04-12,0.75,gap,"jump beyond price bands, cause not checked"
+KGL,2021-04-12,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+RADAAN,2021-04-12,0.5357142857142857,gap,"jump beyond price bands, cause not checked"
+TFL,2021-04-12,0.7833333333333333,gap,"jump beyond price bands, cause not checked"
+FINPIPE,2021-04-15,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SHARDAMOTR,2021-04-16,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SMPL,2021-04-19,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2021-04-22,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+SMPL,2021-04-23,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+COFFEEDAY,2021-04-26,1.840607210626186,gap,"jump beyond price bands, cause not checked"
+KSERASERA,2021-04-26,0.6666666666666667,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2021-04-26,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2021-04-28,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+SMPL,2021-04-29,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+VAIBHAVGBL,2021-05-07,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+ALKYLAMINE,2021-05-11,0.4,split,NSE: FV SPLT FRM RS 5 TO RS 2
+VISESHINFO,2021-05-17,2.0,gap,"jump beyond price bands, cause not checked"
+IRCON,2021-05-20,0.5,split,NSE: BONUS 1:1
+KSERASERA,2021-05-24,1.4999999999999998,gap,"jump beyond price bands, cause not checked"
+VISESHINFO,2021-05-24,2.0,gap,"jump beyond price bands, cause not checked"
+SMPL,2021-05-28,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+JAYBARMARU,2021-06-07,0.5,split,NSE: BONUS 1:1
+SMPL,2021-06-09,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+VIKASECO,2021-06-09,0.7358490566037736,gap,"jump beyond price bands, cause not checked"
+VBL,2021-06-10,0.6666666666666666,split,NSE: BONUS 1:2
+AARTIIND,2021-06-22,0.5,split,NSE: BONUS 1:1
+INVENTURE,2021-06-24,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+BLUECHIP,2021-06-28,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+KAUSHALYA,2021-07-12,1.4516129032258065,gap,"jump beyond price bands, cause not checked"
+UNIVAFOODS,2021-07-12,1.5555555555555554,gap,"jump beyond price bands, cause not checked"
+SALASAR,2021-07-13,0.5,split,NSE: BONUS 1:1
+MOKSH,2021-07-14,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+VEEDOL,2021-07-26,0.2,split,NSE: BONUS 1:1 and FVSPLT FRM RS 5 TO RE 2
+POWERGRID,2021-07-29,0.75,split,NSE: BONUS 1:3
+MAANALU,2021-08-02,0.5,split,NSE: BONUS 1:1
+GLOBE,2021-08-03,0.0666666666666666,split,NSE: BONUS 2:1 and FVSPLT FRM RS 10 TO RS 2
+DTIL,2021-08-05,0.6666666666666666,split,NSE: BONUS 1:2
+DHARAN,2021-08-12,0.1,split,NSE: BONUS 4:1 and FVSPLT FRM RS 2 TO RE 1
+SAGCEM,2021-08-17,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+BCG,2021-08-18,0.8,split,NSE: BONUS 1:4
+REDINGTON,2021-08-18,0.5,split,NSE: BONUS 1:1
+MITTAL,2021-08-31,0.9090909090909092,split,NSE: BONUS 1:10
+RAJMET,2021-09-02,0.6666666666666666,split,NSE: BONUS 1:2
+ATNINTER,2021-09-06,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+PRAXIS,2021-09-07,0.5176470588235295,gap,"jump beyond price bands, cause not checked"
+BASML,2021-09-08,0.6534753932014207,gap,"jump beyond price bands, cause not checked"
+MHRIL,2021-09-08,0.6666666666666666,split,NSE: BONUS 1:2
+GANGAFORGE,2021-09-13,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+MAHLIFE,2021-09-14,0.3333333333333333,split,NSE: BONUS 2:1
+KANPRPLA,2021-09-15,0.6666666666666666,split,NSE: BONUS 1:2
+APLAPOLLO,2021-09-16,0.5,split,NSE: BONUS 1:1
+TPLPLASTEH,2021-09-16,0.5,split,NSE: BONUS 1:1
+CESC,2021-09-17,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+VISESHINFO,2021-09-20,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+LIBAS,2021-09-21,0.8333333333333334,split,NSE: BONUS 1:5
+ARTEMISMED,2021-09-23,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+KPRMILL,2021-09-24,0.2,split,NSE: FVSPLT FRM RS 5 TO RE 1
+CLEDUCATE,2021-09-30,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+ATNINTER,2021-10-04,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+AFFLE,2021-10-07,0.2,split,NSE: FVSPLT FRM RS 10TO RS 2
+TIRUPATIFL,2021-10-07,0.1142857142857142,split,NSE: BONUS 3:4 and FVSPLT FRM RS 10 TO RS 2
+DCMFINSERV,2021-10-11,0.5306122448979592,gap,"jump beyond price bands, cause not checked"
+SRF,2021-10-13,0.2,split,NSE: BONUS 4:1
+VISHWARAJ,2021-10-21,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+GPIL,2021-10-26,0.25,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RS 5
+IRCTC,2021-10-28,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+NIPPOBATRY,2021-10-28,0.5,split,NSE: FV SPLT FRM RS 10 TO RS 5
+PATINTLOG,2021-10-28,0.5503597122302158,gap,"jump beyond price bands, cause not checked"
+VARDHACRLC,2021-10-28,0.7049067035245336,gap,"jump beyond price bands, cause not checked"
+BIGBLOC,2021-11-15,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+MANINFRA,2021-11-17,0.6666666666666666,split,NSE: BONUS 1:2
+SSWL,2021-11-18,0.5,split,NSE: FVSPLT FRM RS 10TO RS 5
+APOLLOPIPE,2021-12-02,0.3333333333333333,split,NSE: BONUS 2:1
+IEX,2021-12-03,0.3333333333333333,split,NSE: BONUS 2:1
+ATNINTER,2021-12-06,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+TTKPRESTIG,2021-12-14,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+KKCL,2021-12-16,0.2,split,NSE: BONUS 4:1
+PRECWIRE,2021-12-22,0.2,split,NSE: FVSPLT FRM RS 5 TO RE 1
+PTL,2021-12-23,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+GLFL,2021-12-27,1.7647058823529411,gap,"jump beyond price bands, cause not checked"
+ANDHRSUGAR,2021-12-30,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+ATNINTER,2022-01-03,0.7499999999999999,gap,"jump beyond price bands, cause not checked"
+IMFA,2022-01-07,0.5,split,NSE: BONUS 1:1
+GTNTEX,2022-01-10,3.795918367346939,gap,"jump beyond price bands, cause not checked"
+IPCALAB,2022-01-10,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+NAGREEKCAP,2022-01-10,2.2857142857142856,gap,"jump beyond price bands, cause not checked"
+ONEPOINT,2022-01-18,0.1333333333333333,split,NSE: BONUS 1:2 and FVSPLT FRM RS 10 TO RS 2
+AURIGROW,2022-01-20,0.5,split,NSE: BONUS 1:1
+AAKASH,2022-02-03,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+INTEGRA,2022-02-03,0.3333333333333333,split,NSE: FVSPLT FRM RS 3 TO RE 1
+SCHAEFFLER,2022-02-08,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+GREENLAM,2022-02-10,0.2,split,NSE: FVSPLT FRM RS 5TO RE 1
+JBMA,2022-02-21,0.4,split,NSE: FVSPLT FRM RS 5 TO RS 2
+HGS,2022-02-22,0.5,split,NSE: BONUS 1:1
+SBC,2022-02-22,0.05,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RE 1
+EASEMYTRIP,2022-02-28,0.5,split,NSE: BONUS 1:1
+SUPREMEENG,2022-03-03,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+VISHAL,2022-03-10,0.3333333333333333,split,NSE: BONUS 2:1
+CCAVENUE,2022-03-14,0.5,split,NSE: BONUS 1:1
+RKFORGE,2022-03-14,0.2,split,NSE: FV SPLT FRM RS10 TO RS2
+BCG,2022-03-15,0.6,split,NSE: BONUS 2:3
+RAJRATAN,2022-03-15,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+DRCSYSTEMS,2022-03-16,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+BSE,2022-03-21,0.3333333333333333,split,NSE: BONUS 2:1
+AURIGROW,2022-03-24,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+NDL,2022-03-24,0.3333333333333333,split,NSE: BONUS 2:1
+VTL,2022-03-24,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+GOLDIAM,2022-03-28,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SUULD,2022-03-30,0.5,split,NSE: BONUS 1:1
+ASIANTILES,2022-04-11,0.7765314926660914,gap,"jump beyond price bands, cause not checked"
+PCBL,2022-04-11,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+ARIHANTCAP,2022-04-12,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+DUCON,2022-04-18,0.9090909090909092,split,NSE: BONUS 1:10
+JUBLFOOD,2022-04-19,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SAREGAMA,2022-04-26,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+BBOX,2022-05-13,0.2,split,NSE: FV SPLT FRM RS10 TO RS 2
+BLS,2022-05-13,0.5,split,NSE: BONUS 1:1
+JETFREIGHT,2022-05-19,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+VBL,2022-06-06,0.6666666666666666,split,NSE: BONUS 1:2
+AUBANK,2022-06-09,0.5,split,NSE: BONUS 1:1
+COSMOFIRST,2022-06-16,0.6666666666666666,split,NSE: BONUS 1:2
+AJANTPHARM,2022-06-22,0.6666666666666666,split,NSE: BONUS- 1:2
+NAZARA,2022-06-24,0.5,split,NSE: BONUS 1:1
+SALASAR,2022-06-27,0.1,split,NSE: FVSPLT FRM RS 10 TO RS 1
+IOC,2022-06-30,0.6666666666666666,split,NSE: BONUS 1:2
+PAISALO,2022-06-30,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+RATNAMANI,2022-06-30,0.6666666666666666,split,NSE: BONUS 1:2
+XPROINDIA,2022-07-01,0.6666666666666666,split,NSE: BONUS 1:2
+UNOMINDA,2022-07-07,0.5,split,NSE: BONUS 1:1
+TORNTPHARM,2022-07-08,0.5,split,NSE: BONUS 1:1
+GMMPFAUDLR,2022-07-11,0.3333333333333333,split,NSE: BONUS 2:1
+STEELXIND,2022-07-12,0.1,split,NSE: FV SPLT FRM RS10 TO RE 1
+SONAMLTD,2022-07-14,0.5,split,NSE: BONUS 1:1
+TCIFINANCE,2022-07-18,0.6645569620253164,gap,"jump beyond price bands, cause not checked"
+RGL,2022-07-19,0.2,split,NSE: FVSPLT FRM RS10 TO RS2
+HNDFDS,2022-07-21,0.2,split,NSE: FVSPLT FRM RS10 TO RS2
+HARDWYN,2022-07-25,0.6666666666666666,split,NSE: BONUS 1:2
+TATASTEEL,2022-07-28,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+GVKPIL,2022-08-12,2.4,gap,"jump beyond price bands, cause not checked"
+RECLTD,2022-08-17,0.75,split,NSE: BONUS 1:3
+MGEL,2022-08-18,0.2012138188608777,gap,"jump beyond price bands, cause not checked"
+RAMASTEEL,2022-08-25,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+PDSL,2022-08-26,0.2033203349007913,gap,"jump beyond price bands, cause not checked"
+KRITIKA,2022-08-30,0.2099644128113879,gap,"jump beyond price bands, cause not checked"
+PEL,2022-08-30,0.5476511808980016,gap,"jump beyond price bands, cause not checked"
+SOTL,2022-09-01,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+DANGEE,2022-09-06,0.0666666666666666,split,NSE: BONUS 1:2 and FVSPLT FRM RS 10 TO RE1
+GAIL,2022-09-06,0.6666666666666666,split,NSE: BONUS 1:2
+KAMDHENU,2022-09-06,0.509375,gap,"jump beyond price bands, cause not checked"
+BANSWRAS,2022-09-08,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+SONATSOFTW,2022-09-08,0.75,split,NSE: BONUS 1:3
+BAJAJFINSV,2022-09-13,0.1,split,NSE: BONUS 1:1 and FV SPLT FRM RS 5 TO RE 1
+BEL,2022-09-15,0.3333333333333333,split,NSE: BONUS 2:1
+RAJMET,2022-09-15,0.6666666666666666,split,NSE: BONUS 1:2
+ECLERX,2022-09-21,0.6666666666666666,split,NSE: BONUS 1:2
+CHOICEIN,2022-09-22,0.5,split,NSE: BONUS 1:1
+BSHSL,2022-09-23,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+RUBYMILLS,2022-09-23,0.5,split,NSE: BONUS 1:1
+SAKSOFT,2022-09-23,0.1,split,NSE: FV SPLT FRM RS10 TO RE 1
+BHARATGEAR,2022-09-27,0.6666666666666666,split,NSE: BONUS 1:2
+LANDSMILL,2022-09-28,0.0666666666666666,split,NSE: BONUS 1:2 and FV SPLT FRM RS 10 TO RE 1
+RAMRAT,2022-09-28,0.5,split,NSE: BONUS 1:1
+INSECTICID,2022-09-30,0.6666666666666666,split,NSE: BONUS 1:2
+MOTHERSON,2022-10-03,0.6666666666666666,split,NSE: BONUS 1:2
+AHLEAST,2022-10-06,0.6666666666666666,split,NSE: BONUS 1:2
+AJOONI,2022-10-07,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+RUCHIRA,2022-10-10,0.9090909090909092,split,NSE: BONUS 1:10
+SBCL,2022-10-12,0.6666666666666666,split,NSE: BONUS 1:2
+HLEGLAS,2022-10-18,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+MBAPL,2022-10-18,0.5,split,NSE: BONUS 1:1
+GLOBAL,2022-10-19,0.5,split,NSE: FV SPLT FRM RS 10 TO RS 5
+TPLPLASTEH,2022-10-19,0.2014966740576496,gap,"jump beyond price bands, cause not checked"
+AXITA,2022-10-21,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+DIL,2022-10-27,0.5,split,NSE: BONUS 1:1
+KSHITIJPOL,2022-10-27,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+NMDC,2022-10-27,0.7055449330783939,gap,"jump beyond price bands, cause not checked"
+SIKKO,2022-10-28,0.6666666666666666,split,NSE: BONUS 1:2
+TDPOWERSYS,2022-10-31,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+NYKAA,2022-11-10,0.1666666666666666,split,NSE: BONUS 5:1
+SSWL,2022-11-10,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+GPTINFRA,2022-11-11,0.5,split,NSE: BONUS 1:1
+MSUMI,2022-11-16,0.7142857142857143,split,NSE: BONUS 2:5
+EASEMYTRIP,2022-11-21,0.125,split,NSE: BONUS 3:1 and FV SPLT FRM RS 2 TO RE 1
+NDLVENTURE,2022-11-22,0.1503148254149971,gap,"jump beyond price bands, cause not checked"
+DEVIT,2022-11-25,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+MAHSEAMLES,2022-11-25,0.5,split,NSE: BONUS 1:1
+RAJMET,2022-11-30,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+LIKHITHA,2022-12-02,0.5,split,NSE: FV SPLT FRM RS 10 TO RS 5
+BLS,2022-12-08,0.5,split,NSE: BONUS 1:1
+AKG,2022-12-16,0.4647501711156742,gap,"jump beyond price bands, cause not checked"
+CLEDUCATE,2022-12-16,0.5,split,NSE: BONUS 1:1
+LANCER,2022-12-16,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+RSWM,2022-12-16,0.6300887448936471,gap,"jump beyond price bands, cause not checked"
+SFL,2022-12-21,0.5,split,NSE: BONUS 1:1
+PRECWIRE,2022-12-22,0.6666666666666666,split,NSE: BONUS 1:2
+ZIMLAB,2022-12-22,0.3333333333333333,split,NSE: BONUS 2:1
+FILATEX,2022-12-27,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+SECURCRED,2023-01-04,0.25,split,NSE: BONUS 3:1
+RAMASTEEL,2023-01-06,0.2,split,NSE: BONUS 4:1
+SPLPETRO,2023-01-06,0.5,split,NSE: FV SPLT FRM RS 4 TO RS 2
+VISHNU,2023-01-13,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+KPIGREEN,2023-01-18,0.5,split,NSE: BONUS 1:1
+HERITGFOOD,2023-01-20,0.4975817923186344,gap,"jump beyond price bands, cause not checked"
+SHRADHA,2023-01-20,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+GVPTECH,2023-01-23,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SERVOTECH,2023-02-03,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+RAJCC,2023-02-09,0.7706708268330734,gap,"jump beyond price bands, cause not checked"
+TVTODAY,2023-02-13,0.780107264748903,gap,"jump beyond price bands, cause not checked"
+ACCURACY,2023-02-15,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+VCL,2023-02-15,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+IRB,2023-02-22,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+BILVYAPAR,2023-02-23,1.963963963963964,gap,"jump beyond price bands, cause not checked"
+VINNY,2023-02-24,0.0434782608695652,split,NSE: BONUS 13:10 and FVSPLT FRM RS 10 TO RE 1
+360ONE,2023-03-02,0.2762927874584108,gap,"jump beyond price bands, cause not checked"
+OSIAHYPER,2023-03-13,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+ASTRAL,2023-03-14,0.75,split,NSE: BONUS 1:3
+MEDICO,2023-03-16,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+HITECH,2023-03-17,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+MIRZAINT,2023-03-29,0.1305121613604904,gap,"jump beyond price bands, cause not checked"
+SCI,2023-03-31,0.7757977621218399,gap,"jump beyond price bands, cause not checked"
+DEEPINDS,2023-04-10,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+ALLCARGO,2023-04-18,0.7523492843718375,gap,"jump beyond price bands, cause not checked"
+TIPSMUSIC,2023-04-21,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+GOYALALUM,2023-04-25,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+APOLLO,2023-05-04,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SIRCA,2023-05-11,0.5,split,NSE: BONUS 1:1
+VISAKAIND,2023-05-15,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SRPL,2023-05-19,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+RADHIKAJWE,2023-05-26,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+VSSL,2023-05-26,0.5,split,NSE: BONUS 1:1
+LODHA,2023-05-31,0.5,split,NSE: BONUS 1:1
+EDELWEISS,2023-06-02,0.5263157894736842,gap,"jump beyond price bands, cause not checked"
+HARDWYN,2023-06-05,0.075,split,NSE: BONUS 1:3 and FVSPLT FRM RS 10 TO RE 1
+NIITLTD,2023-06-08,0.2273063640848545,gap,"jump beyond price bands, cause not checked"
+IONEXCHANG,2023-06-12,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+UDAICEMENT,2023-06-14,0.7735583684950774,gap,"jump beyond price bands, cause not checked"
+VBL,2023-06-15,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+BLUESTARCO,2023-06-20,0.5,split,NSE: BONUS 1:1
+GULPOLY,2023-06-21,0.8333333333333334,split,NSE: BONUS 1:5
+INDIAMART,2023-06-21,0.5,split,NSE: BONUS 1:1
+AKI,2023-06-22,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+KANSAINER,2023-07-04,0.6666666666666666,split,NSE: BONUS 1:2
+BEPL,2023-07-05,0.6666666666666666,split,NSE: BONUS 1:2
+SADHNANIQ,2023-07-05,0.8181818181818182,split,NSE: BONUS 2:9
+APTECHT,2023-07-06,0.7142857142857143,split,NSE: BONUS 2:5
+ROTO,2023-07-07,0.5,split,NSE: BONUS 1:1
+ALPSINDUS,2023-07-10,0.782608695652174,gap,"jump beyond price bands, cause not checked"
+SABEVENTS,2023-07-10,0.4782608695652173,gap,"jump beyond price bands, cause not checked"
+APTECHT,2023-07-14,0.7142857142857143,split,NSE: BONUS 2:5
+THANGAMAYL,2023-07-17,0.5,split,NSE: BONUS 1:1
+ANMOL,2023-07-18,0.2,split,NSE: BONUS 4:1
+NDRAUTO,2023-07-24,0.5,split,NSE: BONUS 1:1
+SHRIPISTON,2023-07-24,0.5,split,NSE: BONUS 1:1
+MAANALU,2023-07-27,0.25,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RS 5
+SERVOTECH,2023-07-28,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+AKSHAR,2023-07-31,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+GAYAHWS,2023-07-31,0.7222222222222222,gap,"jump beyond price bands, cause not checked"
+SUPREMEENG,2023-07-31,0.7333333333333334,gap,"jump beyond price bands, cause not checked"
+KAMOPAINTS,2023-08-01,0.5408647140864714,gap,"jump beyond price bands, cause not checked"
+NINSYS,2023-08-03,0.5597328530691881,gap,"jump beyond price bands, cause not checked"
+SARDAEN,2023-08-04,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+IRISDOREME,2023-08-11,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+LCCINFOTEC,2023-08-14,0.7555555555555555,gap,"jump beyond price bands, cause not checked"
+OILCOUNTUB,2023-08-14,0.7019748653500898,gap,"jump beyond price bands, cause not checked"
+ROLLT,2023-08-14,0.7142857142857143,gap,"jump beyond price bands, cause not checked"
+OSWALSEEDS,2023-08-18,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+GOLDTECH,2023-08-21,0.7387627948375612,gap,"jump beyond price bands, cause not checked"
+BLUECHIP,2023-08-25,2.4444444444444446,gap,"jump beyond price bands, cause not checked"
+BOHRAIND,2023-08-25,0.7034220532319392,gap,"jump beyond price bands, cause not checked"
+CEREBRAINT,2023-08-25,0.6571428571428571,gap,"jump beyond price bands, cause not checked"
+DUCON,2023-08-25,0.7748344370860927,gap,"jump beyond price bands, cause not checked"
+ESSENTIA,2023-08-25,0.782608695652174,gap,"jump beyond price bands, cause not checked"
+FCONSUMER,2023-08-25,0.5238095238095238,gap,"jump beyond price bands, cause not checked"
+GEEKAYWIRE,2023-08-25,0.7676609105180534,gap,"jump beyond price bands, cause not checked"
+KSHITIJPOL,2023-08-25,0.6578947368421053,gap,"jump beyond price bands, cause not checked"
+MAANALU,2023-08-25,0.6971335857220119,gap,"jump beyond price bands, cause not checked"
+PRAXIS,2023-08-25,1.6726618705035972,gap,"jump beyond price bands, cause not checked"
+SRPL,2023-08-25,0.6896551724137931,gap,"jump beyond price bands, cause not checked"
+SUPREMEENG,2023-08-25,0.7647058823529412,gap,"jump beyond price bands, cause not checked"
+WEWIN,2023-08-25,0.6834170854271356,gap,"jump beyond price bands, cause not checked"
+WSI,2023-08-25,0.7475119793586436,gap,"jump beyond price bands, cause not checked"
+GNA,2023-09-01,0.5,split,NSE: BONUS 1:1
+JTLIND,2023-09-07,0.5,split,NSE: BONUS 1:1
+ADFFOODS,2023-09-11,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+POWERGRID,2023-09-12,0.75,split,NSE: BONUS 1:3
+SARVESHWAR,2023-09-15,0.0333333333333333,split,NSE: BONUS 2:1 and FV SPLT FRM RS 10 TO RE 1
+JBCHEPHARM,2023-09-18,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+PFC,2023-09-21,0.8,split,NSE: BONUS 1:4
+BERGEPAINT,2023-09-22,0.8333333333333334,split,NSE: BONUS 1:5
+WINSOME,2023-09-26,60.0,gap,"jump beyond price bands, cause not checked"
+HAL,2023-09-28,0.5,split,NSE: FV SPLT FRM RS 10 TO RS 5
+FOCUS,2023-10-06,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SURYAROSNI,2023-10-06,0.5,split,NSE: FV SPLT FRM RS 10 TO RS 5
+SIGACHI,2023-10-09,0.1,split,NSE: FV SPLT FRM RS 10 TO RE 1
+THEMISMED,2023-10-10,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+GENSOL,2023-10-17,0.3333333333333333,split,NSE: BONUS 2:1
+MBAPL,2023-10-20,0.5,split,NSE: BONUS 1:1
+GEEKAYWIRE,2023-10-23,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+KRISHANA,2023-10-25,0.5,split,NSE: BONUS 1:1
+JAYBARMARU,2023-10-26,0.4,split,NSE: FVSPLT FRM RS 5 TO RS 2
+BCLIND,2023-10-27,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+TALBROAUTO,2023-10-27,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+MITTAL,2023-11-01,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+CANTABIL,2023-11-02,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+DPWIRES,2023-11-08,0.875,split,NSE: BONUS 1:7
+HPAL,2023-11-09,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+HINDCON,2023-11-10,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+MKPL,2023-11-10,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+ATALREAL,2023-11-16,0.2,split,NSE: FV SPLT FRM RS 10 TO RS 2
+SHAILY,2023-11-23,0.2,split,NSE: FV SPLT FRM RS 10 TO RS 2
+SAFARI,2023-12-12,0.5,split,NSE: BONUS 1:1
+SONATSOFTW,2023-12-12,0.5,split,NSE: BONUS 1:1
+TPHQ,2023-12-14,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+KRITIKA,2023-12-19,0.3333333333333333,split,NSE: BONUS 2:1
+AXITA,2023-12-22,0.75,split,NSE: BONUS 1:3
+HMAAGRO,2023-12-29,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+ALLCARGO,2024-01-02,0.25,split,NSE: BONUS 3:1
+NESTLEIND,2024-01-05,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+PGIL,2024-01-05,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+COCHINSHIP,2024-01-10,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+ESSENTIA,2024-01-11,0.5224489795918368,gap,"jump beyond price bands, cause not checked"
+NEWGEN,2024-01-12,0.5,split,NSE: BONUS 1:1
+ADROITINFO,2024-01-19,0.6926994906621392,gap,"jump beyond price bands, cause not checked"
+SBC,2024-01-19,0.6666666666666666,split,NSE: BONUS 1:2
+DOLPHIN,2024-01-29,0.1019884190975636,gap,"jump beyond price bands, cause not checked"
+KANANIIND,2024-01-30,0.5,split,NSE: BONUS 1:1
+NAGREEKEXP,2024-01-30,0.5390381011867583,gap,"jump beyond price bands, cause not checked"
+SALASAR,2024-02-01,0.2,split,NSE: BONUS 4:1
+OSWALSEEDS,2024-02-02,0.8333333333333334,split,NSE: BONUS 1:5
+SANDUMA,2024-02-02,0.1666666666666666,split,NSE: BONUS 5:1
+KAUSHALYA,2024-02-06,98.02030456852792,gap,"jump beyond price bands, cause not checked"
+AKSHAR,2024-02-08,0.8333333333333334,split,NSE: BONUS 1:5
+AKSHAR,2024-02-15,0.8333333333333334,split,NSE: BONUS 1:5
+KPIGREEN,2024-02-15,0.6666666666666666,split,NSE: BONUS 1:2
+CHOICEIN,2024-02-20,0.5,split,NSE: BONUS 1:1
+MASFIN,2024-02-22,0.3333333333333333,split,NSE: BONUS 2:1
+RPPL,2024-02-26,0.3333333333333333,split,NSE: BONUS 2:1
+DRCSYSTEMS,2024-02-27,0.3333333333333333,split,NSE: BONUS 2:1
+FIEMIND,2024-02-28,0.5,split,NSE: BONUS 1:1
+CGCL,2024-03-05,0.25,split,NSE: BONUS 1:1 and FV SPLT FRM RS 2 TO RE 1
+MANORAMA,2024-03-07,0.2,split,NSE: FV SPLT FRM RS 10 TO RS 2
+BALKRISHNA,2024-03-15,0.6572890025575447,gap,"jump beyond price bands, cause not checked"
+GAEL,2024-03-15,0.5,split,NSE: BONUS 1:1
+MKPL,2024-03-15,0.3333333333333333,split,NSE: BONUS 2:1
+RAMASTEEL,2024-03-19,0.3333333333333333,split,NSE: BONUS 2:1
+ADVANIHOTR,2024-03-20,0.5,split,NSE: BONUS 1:1
+NRL,2024-03-20,0.6666666666666666,split,NSE: BONUS 1:2
+PAISALO,2024-03-20,0.5,split,NSE: BONUS 1:1
+REFEX,2024-03-22,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+TIL,2024-03-26,0.2818328550932568,gap,"jump beyond price bands, cause not checked"
+MONTEIL,2024-03-28,0.0647058823529411,split,NSE: BONUS 6:11 and FVSPLT FRM RS 10 TO RE 1
+PERSISTENT,2024-03-28,0.5,split,NSE: FV SPLT FRM RS10 TO RS 5
+CUPID,2024-04-04,0.05,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RE 1
+BTML,2024-04-05,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+BESTAGRO,2024-04-10,0.5910614525139665,gap,"jump beyond price bands, cause not checked"
+SBGLP,2024-04-18,0.1018022157553479,gap,"jump beyond price bands, cause not checked"
+MHLXMIRU,2024-04-19,0.6907378335949764,gap,"jump beyond price bands, cause not checked"
+ANUP,2024-04-23,0.5,split,NSE: BONUS 1:1
+ASTERDM,2024-04-23,0.7733515145612155,gap,"jump beyond price bands, cause not checked"
+BBL,2024-04-24,0.5,split,NSE: FV SPLT FRM RS 10 TO RS 5
+BHAGCHEM,2024-05-02,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SEMAC,2024-05-03,0.6806198606628011,gap,"jump beyond price bands, cause not checked"
+SONAMLTD,2024-05-10,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+CANBK,2024-05-15,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+KEEPLEARN,2024-05-15,0.6611570247933884,gap,"jump beyond price bands, cause not checked"
+VIJIFIN,2024-05-15,0.7662337662337663,gap,"jump beyond price bands, cause not checked"
+VARDMNPOLY,2024-05-17,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+BDL,2024-05-24,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+GMBREW,2024-05-24,0.8,split,NSE: BONUS 1:4
+INOXWIND,2024-05-24,0.25,split,NSE: BONUS 3:1
+SDBL,2024-05-24,0.4,split,NSE: FVSPLT FRM RS 5 TO RS 2
+UEL,2024-05-27,3.5,gap,"jump beyond price bands, cause not checked"
+BALAXI,2024-05-30,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+DAVANGERE,2024-05-31,0.1,gap,"jump beyond price bands, cause not checked"
+MOTILALOFS,2024-06-10,0.25,split,NSE: BONUS 3:1
+SANOFI,2024-06-13,0.6254560617116648,gap,"jump beyond price bands, cause not checked"
+KAMOPAINTS,2024-06-14,0.2061502301439624,gap,"jump beyond price bands, cause not checked"
+BPCL,2024-06-21,0.5,split,NSE: BONUS 1:1
+HINDPETRO,2024-06-21,0.6666666666666666,split,NSE: BONUS 1:2
+PREMEXPLN,2024-06-21,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+AURIONPRO,2024-06-27,0.5,split,NSE: BONUS 1:1
+SHAREINDIA,2024-06-27,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+AVONMORE,2024-06-28,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+OCCL,2024-07-01,0.2457396888120523,gap,"jump beyond price bands, cause not checked"
+OIL,2024-07-02,0.6666666666666666,split,NSE: BONUS 1:2
+GPTINFRA,2024-07-03,0.5,split,NSE: BONUS 1:1
+REMSONSIND,2024-07-05,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+VERTOZ,2024-07-05,0.05,split,NSE: BONUS 1:1 and FV SPLT FRM RS 10 TO RE 1
+PGEL,2024-07-10,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+RAYMOND,2024-07-11,0.6039098887867939,gap,"jump beyond price bands, cause not checked"
+GATECHDVR,2024-07-16,0.6873065015479877,gap,"jump beyond price bands, cause not checked"
+MMFL,2024-07-16,0.5,split,NSE: BONUS 1:1
+KPIGREEN,2024-07-18,0.5,split,NSE: FVSPLT FRM RS10 TO RS 5
+ELECON,2024-07-19,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+ALMONDZ,2024-07-23,0.1666666666666666,split,NSE: FV SPLT FRM RS 6 TO RE 1
+KSB,2024-07-25,0.2,split,NSE: FV SPLT FRM RS 10 TO RS2
+AARTECH,2024-08-09,0.3333333333333333,split,NSE: BONUS 1:2 and FVSPLT FRM RS 10 TO RS 5
+DJML,2024-08-09,0.3333333333333333,split,NSE: BONUS 2:1
+FILATFASH,2024-08-09,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+KAPSTON,2024-08-09,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+RUSHIL,2024-08-09,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SAKUMA,2024-08-09,0.2,split,NSE: BONUS 4:1
+GRPLTD,2024-08-12,0.25,split,NSE: BONUS 3:1
+EIHAHOTELS,2024-08-13,0.5,split,NSE: BONUS 1:1
+VINNY,2024-08-14,0.743271221532091,gap,"jump beyond price bands, cause not checked"
+AKSHAR,2024-08-23,0.7181818181818181,gap,"jump beyond price bands, cause not checked"
+CDSL,2024-08-23,0.5,split,NSE: BONUS 1:1
+CCCL,2024-09-03,7.266666666666667,gap,"jump beyond price bands, cause not checked"
+SAPPHIRE,2024-09-05,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+VSTIND,2024-09-06,0.0909090909090909,split,NSE: BONUS 10:1
+SHEKHAWATI,2024-09-10,9.799319727891158,gap,"jump beyond price bands, cause not checked"
+ANDHRAPAP,2024-09-11,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+BIGBLOC,2024-09-12,0.5,split,NSE: BONUS 1:1
+VBL,2024-09-12,0.4,split,NSE: FV SPLT FRM RS 5 TO RS 2
+KIMS,2024-09-13,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+MONARCH,2024-09-13,0.5,split,NSE: BONUS 1:1
+SADHNANIQ,2024-09-13,0.7295001231223837,gap,"jump beyond price bands, cause not checked"
+SPORTKING,2024-09-13,0.1,split,NSE: FVSPLT FRM RS10 TO RE1
+RPPL,2024-09-17,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+NDL,2024-09-19,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SAKSOFT,2024-09-19,0.8,split,NSE: BONUS 1:4
+AXITA,2024-09-20,0.75,split,NSE: BONUS 1:3
+MINDTECK,2024-09-20,0.8,split,NSE: BONUS 1:4
+PHOENIXLTD,2024-09-20,0.5,split,NSE: BONUS 1:1
+RITES,2024-09-20,0.5,split,NSE: BONUS 1:1
+ROSSELLIND,2024-09-20,0.2892302742700877,gap,"jump beyond price bands, cause not checked"
+UEL,2024-09-20,0.8,split,NSE: BONUS 1:4
+NDRAUTO,2024-09-25,0.5,split,NSE: BONUS 1:1
+SANGHVIMOV,2024-09-27,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+GPIL,2024-10-04,0.2,split,NSE: FVSPLT FRM RS 5 TO RE 1
+NBCC,2024-10-07,0.6666666666666666,split,NSE: BONUS 1:2
+POWERMECH,2024-10-08,0.5,split,NSE: BONUS 1:1
+JINDALSAW,2024-10-09,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+HERCULES,2024-10-11,0.2798644866696126,gap,"jump beyond price bands, cause not checked"
+VAISHALI,2024-10-15,0.1,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RS 2
+POCL,2024-10-16,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+HEGAM,2024-10-18,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SUKHJITS,2024-10-25,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+DRREDDY,2024-10-28,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+MASKINVEST,2024-10-28,1.498993265291953,gap,"jump beyond price bands, cause not checked"
+RELIANCE,2024-10-28,0.5,split,NSE: BONUS 1:1
+JASH,2024-10-30,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+PREMIERPOL,2024-11-05,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+MOTISONS,2024-11-08,0.1015434606011372,gap,"jump beyond price bands, cause not checked"
+ROTO,2024-11-08,0.5061508290247816,gap,"jump beyond price bands, cause not checked"
+WEL,2024-11-12,0.100684012018155,gap,"jump beyond price bands, cause not checked"
+JTLIND,2024-11-14,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+SHAKTIPUMP,2024-11-25,0.1666666666666666,split,NSE: BONUS 5:1
+EASEMYTRIP,2024-11-29,0.5,split,NSE: BONUS 1:1
+RPEL,2024-11-29,0.5067984771411204,gap,"jump beyond price bands, cause not checked"
+DIACABS,2024-12-03,0.1,split,NSE: FVSPLT FRM RS10 TO RE 1
+WIPRO,2024-12-03,0.5,split,NSE: BONUS 1:1
+TARACHAND,2024-12-05,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+STAR,2024-12-06,0.4377293693815023,gap,"jump beyond price bands, cause not checked"
+GLOBAL,2024-12-10,0.4,split,NSE: FV SPLT FRM RS 5 TO RS 2
+SHRADHA,2024-12-10,0.4,split,NSE: FVSPLT FRM RS 5 TO RS 2
+EXXARO,2024-12-13,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+PCJEWELLER,2024-12-16,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SKYGOLD,2024-12-16,0.1,split,NSE: BONUS 9:1
+LINC,2024-12-20,0.25,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RS 5
+ATLASCYCLE,2024-12-27,2.1837088388214903,gap,"jump beyond price bands, cause not checked"
+DHANBANK,2024-12-27,0.7462112644198146,gap,"jump beyond price bands, cause not checked"
+HARDWYN,2024-12-27,0.7142857142857143,split,NSE: BONUS 2:5
+MAZDOCK,2024-12-27,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+NMDC,2024-12-27,0.3333333333333333,split,NSE: BONUS 2:1
+BANCOINDIA,2024-12-30,0.5,split,NSE: BONUS 1:1
+SURYAROSNI,2025-01-01,0.5,split,NSE: BONUS 1:1
+GARFIBRES,2025-01-03,0.2,split,NSE: BONUS 4:1
+KPIGREEN,2025-01-03,0.6666666666666666,split,NSE: BONUS 1:2
+JAGSNPHARM,2025-01-08,0.4,split,NSE: FVSPLT FRM RS 5 TO RS 2
+KAMDHENU,2025-01-08,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SHRIRAMFIN,2025-01-10,0.2014342402619357,gap,"jump beyond price bands, cause not checked"
+CALSOFT,2025-01-15,0.5959772627896808,gap,"jump beyond price bands, cause not checked"
+JAIBALAJI,2025-01-17,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+KITEX,2025-01-17,0.3333333333333333,split,NSE: BONUS 2:1
+NAVA,2025-01-20,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+MAZDA,2025-01-28,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+IGL,2025-01-31,0.5,split,NSE: BONUS 1:1
+JBMA,2025-01-31,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+SENCO,2025-01-31,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+REDTAPE,2025-02-04,0.25,split,NSE: BONUS 3:1
+KSOLVES,2025-02-06,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+AGIIL,2025-02-07,0.5068466298899499,gap,"jump beyond price bands, cause not checked"
+RAMAPHO,2025-02-07,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+TTL,2025-02-12,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+TARIL,2025-02-14,0.5,split,NSE: BONUS 1:1
+KOTHARIPRO,2025-02-18,0.5,split,NSE: BONUS 1:1
+JINDWORLD,2025-02-28,0.2,split,NSE: BONUS 4:1
+COASTCORP,2025-03-04,0.2,split,NSE: FV SPLT FRM RS10 TO RS 2
+MGEL,2025-03-04,0.5,split,NSE: FV SPLT FRM RS 2 TO RE 1
+ANANDRATHI,2025-03-05,0.5,split,NSE: BONUS 1:1
+KESORAMIND,2025-03-10,0.0499706916764361,gap,"jump beyond price bands, cause not checked"
+SBC,2025-03-10,0.6666666666666666,split,NSE: BONUS 1:2
+IOLCP,2025-03-11,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+GREENLAM,2025-03-21,0.5,split,NSE: BONUS 1:1
+DHARAN,2025-04-04,0.5,split,NSE: BONUS 1:1
+SIEMENS,2025-04-07,0.4971439586863225,gap,"jump beyond price bands, cause not checked"
+QUESS,2025-04-15,0.4694990907588031,gap,"jump beyond price bands, cause not checked"
+AFIL,2025-04-17,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+NAVKARURB,2025-04-24,0.412621359223301,gap,"jump beyond price bands, cause not checked"
+STLTECH,2025-04-24,0.7026560883063125,gap,"jump beyond price bands, cause not checked"
+ACUTAAS,2025-04-25,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+UNITEDPOLY,2025-05-02,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+NAUKRI,2025-05-07,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+CHEMBOND,2025-05-09,0.5277574872169467,gap,"jump beyond price bands, cause not checked"
+CPCAP,2025-05-09,0.6577777777777778,gap,"jump beyond price bands, cause not checked"
+NAVKARURB,2025-05-09,0.5172413793103449,gap,"jump beyond price bands, cause not checked"
+RAYMOND,2025-05-14,0.3356133733938503,gap,"jump beyond price bands, cause not checked"
+ABFRL,2025-05-22,0.3643799962818368,gap,"jump beyond price bands, cause not checked"
+BSE,2025-05-23,0.3333333333333333,split,NSE: BONUS 2:1
+UEL,2025-05-30,0.5952380952380952,split,NSE: BONUS 17:25
+COFORGE,2025-06-04,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+VESUVIUS,2025-06-10,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+VIMTALABS,2025-06-13,0.5,split,NSE: BONUS 1:1
+BAJFINANCE,2025-06-16,0.1,split,NSE: BONUS 4:1 and FV SPLT FRM RS 2 TO RE 1
+SUMEETINDS,2025-06-19,10.899795501022496,gap,"jump beyond price bands, cause not checked"
+WAAREEINDO,2025-06-19,50.02121212121212,gap,"jump beyond price bands, cause not checked"
+VMART,2025-06-23,0.25,split,NSE: BONUS 3:1
+CONCOR,2025-07-04,0.8,split,NSE: BONUS 1:4
+IRISDOREME,2025-07-04,0.5,split,NSE: BONUS 1:1
+PARAS,2025-07-04,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+SHARDAMOTR,2025-07-04,0.5,split,NSE: BONUS 1:1
+DYCL,2025-07-11,0.5,split,NSE: BONUS 1:1
+ROTO,2025-07-11,0.3333333333333333,split,NSE: BONUS 2:1
+VERTOZ,2025-07-11,10.499454743729553,gap,"jump beyond price bands, cause not checked"
+BCG,2025-07-14,2.126829268292683,gap,"jump beyond price bands, cause not checked"
+ANUHPHR,2025-07-15,0.5,split,NSE: BONUS 1:1
+ASHOKLEY,2025-07-16,0.5,split,NSE: BONUS 1:1
+IFGLEXPOR,2025-07-18,0.5,split,NSE: BONUS 1:1
+INDOTHAI,2025-07-18,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+MOTHERSON,2025-07-18,0.6666666666666666,split,NSE: BONUS 1:2
+MSUMI,2025-07-18,0.6666666666666666,split,NSE: BONUS 1:2
+KELLTONTEC,2025-07-25,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+NESTLEIND,2025-08-08,0.5,split,NSE: BONUS 1:1
+INDIAGLYCO,2025-08-12,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+VRLLOG,2025-08-14,0.5,split,NSE: BONUS 1:1
+EASTSILK,2025-08-18,13.333333333333332,gap,"jump beyond price bands, cause not checked"
+DEVIT,2025-08-21,0.4,split,NSE: FV SPLT FRM RS 5 TO RS 2
+AARON,2025-08-25,0.5,split,NSE: BONUS 1:1
+HDFCBANK,2025-08-26,0.5,split,NSE: BONUS 1:1
+KARURVYSYA,2025-08-26,0.8333333333333334,split,NSE: BONUS 1:5
+STEELCAS,2025-08-29,0.2,split,NSE: FVSPLT FRM RS 5 TO RE 1
+PAVNAIND,2025-09-01,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+PATANJALI,2025-09-11,0.3333333333333333,split,NSE: BONUS 2:1
+FISCHER,2025-09-12,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+NDTV,2025-09-12,0.7540174617233962,gap,"jump beyond price bands, cause not checked"
+GODFRYPHLP,2025-09-16,0.3333333333333333,split,NSE: BONUS 2:1
+ZYDUSWELL,2025-09-18,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+TFCILTD,2025-09-19,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+ADANIPOWER,2025-09-22,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SANDUMA,2025-09-22,0.3333333333333333,split,NSE: BONUS 2:1
+PIDILITIND,2025-09-23,0.5,split,NSE: BONUS 1:1
+TIMETECHNO,2025-09-23,0.5,split,NSE: BONUS 1:1
+SHANKARA,2025-09-24,0.2574457344775366,gap,"jump beyond price bands, cause not checked"
+NAZARA,2025-09-26,0.25,split,NSE: BONUS 1:1 and FV SPLT FRM RS 4 TO RS 2
+RMDRIP,2025-09-26,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+SHILPAMED,2025-10-03,0.5,split,NSE: BONUS 1:1
+SUMEETINDS,2025-10-03,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+SIGMA,2025-10-06,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+AGIIL,2025-10-10,0.2,split,NSE: FVSPLT FRM RS 5 TO RE 1
+CAPTRUST,2025-10-10,0.6888789837307778,gap,"jump beyond price bands, cause not checked"
+LGHL,2025-10-10,0.4166666666666667,split,NSE: BONUS 7:5
+UEL,2025-10-10,0.3333333333333333,split,NSE: BONUS 2:1
+UNIVASTU,2025-10-13,0.3333333333333333,split,NSE: BONUS 2:1
+GOKULAGRO,2025-10-14,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+TATAINVEST,2025-10-14,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+TMPV,2025-10-14,0.6053726825576996,gap,"jump beyond price bands, cause not checked"
+SKFINDIA,2025-10-15,0.4592284961265075,gap,"jump beyond price bands, cause not checked"
+ABINFRA,2025-10-17,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+ROLEXRINGS,2025-10-17,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+GEEKAYWIRE,2025-10-30,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+FCL,2025-10-31,0.1,split,NSE: BONUS 4:1 and FVSPLT FRM RS 2 TO RE 1
+BEML,2025-11-03,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+ALLCARGO,2025-11-12,0.3129613227044582,gap,"jump beyond price bands, cause not checked"
+SMCGLOBAL,2025-11-14,0.5,split,NSE: BONUS 1:1
+WEBELSOLAR,2025-11-14,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+HDFCAMC,2025-11-26,0.5,split,NSE: BONUS 1:1
+SIKKO,2025-11-27,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+THYROCARE,2025-11-28,0.3333333333333333,split,NSE: BONUS 2:1
+CAMS,2025-12-05,0.2,split,NSE: FV SPLT FRM RS 10 TO RS 2
+HCC,2025-12-05,0.7706245181187354,gap,"jump beyond price bands, cause not checked"
+SIKKO,2025-12-08,0.5,split,NSE: BONUS 1:1
+BECTORFOOD,2025-12-12,0.2,split,NSE: FV SPLT FRM RS 10 TO RS 2
+BHARATRAS,2025-12-12,0.25,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RS 5
+MONEYBOXX,2025-12-15,0.5,split,NSE: BONUS 1:1
+VIVIMEDLAB,2025-12-18,5.656565656565657,gap,"jump beyond price bands, cause not checked"
+LALPATHLAB,2025-12-19,0.5,split,NSE: BONUS 1:1
+KMEW,2025-12-22,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+GRMOVER,2025-12-24,0.3333333333333333,split,NSE: BONUS 2:1
+DCMSRIND,2025-12-26,0.2962360594795539,gap,"jump beyond price bands, cause not checked"
+NUVAMA,2025-12-26,0.2,split,NSE: FV SPLT FRM RS 10 TO RS 2
+RAMRAT,2025-12-26,0.5,split,NSE: BONUS 1:1
+MCX,2026-01-02,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+ORIENTTECH,2026-01-05,0.9090909090909092,split,NSE: BONUS 1:10
+SKMEGGPROD,2026-01-12,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+AIIL,2026-01-13,0.2,split,NSE: BONUS 4:1
+AJMERA,2026-01-14,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+KOTAKBANK,2026-01-14,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+BESTAGRO,2026-01-16,0.0666666666666666,split,NSE: BONUS 1:2 and FVSPLT FRM RS 10 TO RE 1
+CLCIND,2026-01-30,3.05,gap,"jump beyond price bands, cause not checked"
+AXITA,2026-02-13,0.9090909090909092,split,NSE: BONUS 1:10
+DELPHIFX,2026-02-13,0.0666666666666666,split,NSE: BONUS 2:1 and FVSPLT FRM RS 10 TO RS 2
+SADHNANIQ,2026-02-18,0.2959001782531194,gap,"jump beyond price bands, cause not checked"
+ANGELONE,2026-02-26,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+INFOBEAN,2026-02-27,0.25,split,NSE: BONUS 3:1
+VGL,2026-03-02,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+AQYLON,2026-03-05,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+KAPSTON,2026-03-06,0.6666666666666666,split,NSE: BONUS 1:2
+SILVERTUC,2026-03-06,0.1,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RS 2
+CUPID,2026-03-09,0.2,split,NSE: BONUS 4:1
+ECLERX,2026-03-13,0.5,split,NSE: BONUS 1:1
+MAHAPEXLTD,2026-03-20,0.4775413711583924,gap,"jump beyond price bands, cause not checked"
+METROPOLIS,2026-03-20,0.25,split,NSE: BONUS 3:1
+KILITCH,2026-03-24,0.5,split,NSE: BONUS 1:1
+V2RETAIL,2026-03-25,0.1011830635118306,gap,"jump beyond price bands, cause not checked"
+HIRECT,2026-03-27,0.5,split,NSE: BONUS 1:1
+IRB,2026-03-30,0.5,split,NSE: BONUS 1:1
+RNBDENIMS,2026-04-02,0.3333333333333333,split,NSE: BONUS 1:2 and FV SPLT FRM RS 2 TO RE 1
+RMDRIP,2026-04-10,0.5833333333333334,split,NSE: BONUS 5:7
+PASHUPATI,2026-04-17,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+ARIHANT,2026-04-20,24.464060529634303,gap,"jump beyond price bands, cause not checked"
+EVONILE,2026-04-20,1.4741539605801413,gap,"jump beyond price bands, cause not checked"
+GOODYEAR,2026-04-20,0.6280913872968517,gap,"jump beyond price bands, cause not checked"
+GRAUWEIL,2026-04-20,0.592560553633218,gap,"jump beyond price bands, cause not checked"
+KOVAI,2026-04-20,2.13451574719112,gap,"jump beyond price bands, cause not checked"
+SICAGEN,2026-04-20,2.279260780287474,gap,"jump beyond price bands, cause not checked"
+AHCL,2026-04-24,0.1,split,NSE: BONUS 1:1 and FVSPLT FRM RS 10 TO RS 2
+VEDL,2026-04-30,0.374224405377456,gap,"jump beyond price bands, cause not checked"
+AVROIND,2026-05-05,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+LEMERITE,2026-05-29,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+LICI,2026-05-29,0.5,split,NSE: BONUS 1:1
+SETCO,2026-06-02,0.5566037735849056,gap,"jump beyond price bands, cause not checked"
+ANANDRATHI,2026-06-03,0.5,split,NSE: BONUS 1:1
+TRENT,2026-06-04,0.6666666666666666,split,NSE: BONUS 1:2
+E2E,2026-06-05,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+CUB,2026-06-12,0.75,split,NSE: BONUS 1:3
+BRIGADE,2026-06-17,0.75,split,NSE: BONUS 1:3
+DBEIL,2026-06-19,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+KOTYARK,2026-06-24,0.0909090909090909,split,NSE: BONUS 10:1
+ZFCVINDIA,2026-06-24,0.1666666666666666,split,NSE: BONUS 5:1
+KRISHANA,2026-07-03,0.2,split,NSE: FV SPLT FRM RS 10 TO RS 2
+MBAPL,2026-07-03,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+GOLDIAM,2026-07-10,0.75,split,NSE: BONUS 1:3
+MWL,2026-07-10,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+POCL,2026-07-21,0.4,split,NSE: FVSPLT FRM RS 5 TO RS 2
+TRIVENI,2026-07-22,0.6149522799575822,gap,"jump beyond price bands, cause not checked"
+JLHL,2026-07-24,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+HARDWYN,2026-07-28,0.7142857142857143,split,NSE: BONUS 2:5
+NARMADA,2026-07-31,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+TEMBO,2026-08-05,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+GENESYS,2026-08-06,0.6542439914815942,gap,"jump beyond price bands, cause not checked"
+BURNPUR,2026-08-11,3.060606060606061,gap,"jump beyond price bands, cause not checked"
+LANCER,2026-08-17,0.072879091516366,gap,"jump beyond price bands, cause not checked"
+WATERBASE,2026-08-17,0.6208277703604806,gap,"jump beyond price bands, cause not checked"
+KIRLPNU,2026-08-18,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+GOODLUCK,2026-08-21,0.3333333333333333,split,NSE: BONUS 2:1
+TDPOWERSYS,2026-08-24,0.5,split,NSE: FVSPLT FRM RS 2 TO RE 1
+CORDELIA,2026-08-25,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+DUCON,2026-08-25,0.7337662337662337,gap,"jump beyond price bands, cause not checked"
+MBECL,2026-09-01,65.13761467889908,gap,"jump beyond price bands, cause not checked"
+INDIAGLYCO,2026-09-02,0.2023927318521183,gap,"jump beyond price bands, cause not checked"
+TCC,2026-09-04,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+HEGAM,2026-09-07,0.3570202540336423,gap,"jump beyond price bands, cause not checked"
+PGIL,2026-09-11,0.5,split,NSE: BONUS 1:1
+TAALTECH,2026-09-22,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+AASTHA,2026-09-28,0.5,split,NSE: BONUS 1:1
+BLSE,2026-10-06,0.5,split,NSE: FVSPLT FRM RS 10 TO RS 5
+VERANDA,2026-10-06,0.1334837375446512,gap,"jump beyond price bands, cause not checked"
+BHAGYANGR,2026-10-08,0.0857991420085799,gap,"jump beyond price bands, cause not checked"
+BUILDPRO,2026-10-08,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+MOLDTECH,2026-10-09,0.5,split,NSE: BONUS 1:1
+MOLDTKPAC,2026-10-09,0.5,split,NSE: BONUS 1:1
+BANSALWIRE,2026-10-16,0.2,split,NSE: FVSPLT FRM RS 5 TO RE 1
+CCAVENUE,2026-10-19,9.808387563268258,gap,"jump beyond price bands, cause not checked"
+JSWDULUX,2026-10-22,0.1,split,NSE: FV SPLT FRM RS10 TO RE1
+AZADIND,2026-10-23,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+CONCORDBIO,2026-11-04,0.5,split,NSE: BONUS 1:1
+MELSTAR,2026-11-04,77.6470588235294,gap,"jump beyond price bands, cause not checked"
+GNRL,2026-11-05,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+KMEW,2026-11-06,0.2,split,NSE: FV SPLT FRM RS 5 TO RE 1
+PASHUPATI,2026-11-13,0.4,split,NSE: BONUS 3:2
+BNAGROCHEM,2026-11-16,0.1,split,NSE: FVSPLT FRM RS 10 TO RE 1
+VGL,2026-11-27,0.4,split,NSE: FV SPLT FRM RS 5 TO RS 2
+INTERARCH,2026-11-30,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+TECHM,2026-11-30,0.5,split,NSE: BONUS 1:1
+KAPSTON,2026-12-10,0.2,split,NSE: FVSPLT FRM RS 5 TO RE 1
+SPAL,2026-12-10,0.2,split,NSE: FVSPLT FRM RS 10 TO RS 2
+ARCOTECH,2026-12-16,4.681818181818182,gap,"jump beyond price bands, cause not checked"
+CHOICEIN,2026-12-18,0.5,split,NSE: BONUS 1:1
+BOSCHLTD,2026-12-23,0.05,split,NSE: BONUS 3:1 and FVSPLT FRM RS 10 TO RS 2
+SBCL,2026-12-24,0.3333333333333333,split,NSE: BONUS 2:1
+MITTAL,2026-12-28,10.573033707865168,gap,"jump beyond price bands, cause not checked"

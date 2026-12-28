@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>D5 paper trading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--page:#eef1f0;--card:#fff;--sunk:#f4f6f5;--text:#14201d;--muted:#5b6965;--line:#dce3e0;--paper:#257de0;--good:#0a6b3d;--bad:#b32626;--warn:#8a5200;--live:#0b8a50;--floor:#10231f;--floor2:#17312b;--ftext:#e6f2ee;--fmuted:#92aea6;--glow:#4be3a4;--amber:#ffc35c}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0c1412;--card:#14201d;--sunk:#1a2925;--text:#e8f0ed;--muted:#93a59f;--line:#263833;--paper:#338ced;--good:#4bd18b;--bad:#f28b8b;--warn:#f0b45a;--live:#3ddb95;--floor:#10211d;--floor2:#18302a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 Figtree,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1240px;margin:0 auto;padding:20px 20px 64px}
+h1,h2,h3,.big{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;letter-spacing:-.01em}
+h1{font-size:28px;line-height:1.1;margin:0}h2{font-size:21px;margin:44px 0 4px}h3{font-size:15px;margin:0}
+p{margin:4px 0}.muted{color:var(--muted)}.up{color:var(--good)}.down{color:var(--bad)}.warn{color:var(--warn)}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.note{border-left:4px solid var(--warn);margin-bottom:14px}.note ul{margin:4px 0 0;padding-left:20px}
+.kpis{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:12px}
+.kpis .big{font-size:26px;font-weight:700;line-height:1.2}.kpis .hero .big{font-size:38px}
+.kpis span{color:var(--muted);font-size:13px}
+/* agent floor */
+.floor{background:var(--floor);color:var(--ftext);border-radius:18px;padding:18px;margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:18px}
+.floor .muted{color:var(--fmuted)}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.fhead h2{margin:0}.badge{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:5px 12px;background:var(--floor2);font-weight:600;font-size:13px}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--fmuted)}.badge.live i{background:var(--glow);animation:pulse 1.4s infinite}.badge.replay i{background:var(--amber)}.badge.bad i{background:#ff8b8b}
+.desks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.desk{background:var(--floor2);border:1px solid transparent;border-radius:12px;padding:10px 12px 12px;min-height:206px;transition:border-color .3s,background .3s}
+.desk svg{display:block;width:100%;height:84px}
+.desk h3{margin-top:4px}.desk p{font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.desk .st{font-size:12px;font-weight:600;color:var(--fmuted);display:flex;gap:6px;align-items:center}.desk .st i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.shift{background:none;border:1px dashed #3a5a51}.shift p{margin:7px 0}.shift b{font-weight:600}.desk.on{border-color:var(--glow);background:#1d3d35}.desk.on .st{color:var(--glow)}.desk.fail{border-color:#ff8b8b}.desk.fail .st{color:#ffaaaa}
+.replaying .shift{background:none;border:1px dashed #3a5a51}.shift p{margin:7px 0}.shift b{font-weight:600}.desk.on{border-color:var(--amber)}.replaying .desk.on .st{color:var(--amber)}
+.bot .eye{animation:blink 5s infinite}.bot .scr{fill:#0a1714}.bot .bar{fill:#3a5a51}
+.on .bot .head{animation:bob .9s ease-in-out infinite}.on .bot .bar{fill:var(--glow);animation:type 1.1s steps(4) infinite}.on .bot .b2{animation-delay:.25s}.on .bot .b3{animation-delay:.5s}
+.on .bot .arm{animation:tap .28s ease-in-out infinite alternate}.on .bot .arm.r{animation-direction:alternate-reverse}.on .bot .ant{fill:var(--glow)}
+.replaying .on .bot .bar,.replaying .on .bot .ant{fill:var(--amber)}
+.bot .bar{transform-box:fill-box;transform-origin:left}
+@keyframes pulse{50%{opacity:.35}}@keyframes blink{0%,95%,100%{opacity:1}97%{opacity:0}}@keyframes bob{50%{transform:translateY(-1.6px)}}@keyframes type{from{transform:scaleX(.15)}to{transform:scaleX(1)}}@keyframes tap{to{transform:translateY(-3px)}}
+.feed{display:flex;flex-direction:column;min-height:0;position:relative}.feed ol{list-style:none;margin:8px 0 0;padding:0 6px 0 0;overflow:auto;position:absolute;inset:26px 0 0}
+.feed li{padding:8px 0;border-top:1px solid #ffffff17;font-size:13px;line-height:1.4}.feed b{font-weight:600}.feed time{color:var(--fmuted);font-size:12px;float:right}
+.feed li.now{color:var(--amber)}
+/* panels */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:10px}
+.groups{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:10px}
+.groups .big{font-size:21px;font-weight:700}.slots{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0}.slots i{width:12px;height:12px;border-radius:3px;border:1.5px solid var(--muted);opacity:.6}.slots i.f{background:var(--paper);border-color:var(--paper);opacity:1}
+.gate{font-size:13px;font-weight:600}
+.seg{display:inline-flex;background:var(--sunk);border-radius:9px;padding:3px}.seg button{border:0;background:none;color:var(--muted);font:600 13px Figtree,sans-serif;padding:6px 12px;border-radius:7px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--card);color:var(--text);box-shadow:0 1px 3px #0002}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th{color:var(--muted);font-weight:600;font-size:13px;text-align:left;white-space:nowrap}th,td{padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}.n{text-align:right;white-space:nowrap}td.n+td:not(.n),th.n+th:not(.n){padding-left:14px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;margin:8px 0}.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.chart{position:relative}.chart svg{display:block;width:100%}.chart text{fill:var(--muted);font:12px Figtree,sans-serif}.chart text.lab{fill:var(--text);font-weight:600}
+.tip{position:absolute;pointer-events:none;background:var(--text);color:var(--card);font-size:12.5px;line-height:1.45;padding:7px 10px;border-radius:8px;white-space:pre;transform:translate(-50%,-112%);display:none;z-index:3}
+details{margin-top:10px}summary{cursor:pointer;color:var(--muted);font-size:13px;font-weight:600}
+footer{margin-top:44px;color:var(--muted);font-size:13px}a{color:inherit}
+@media (max-width:1080px){.floor{grid-template-columns:1fr}.feed{height:280px}.desks{grid-template-columns:repeat(3,minmax(0,1fr))}.groups{grid-template-columns:repeat(3,minmax(0,1fr))}.kpis{grid-template-columns:repeat(4,1fr)}.kpis .hero{grid-column:1/-1}}
+@media (max-width:720px){main{padding:16px 12px 48px}.two{grid-template-columns:minmax(0,1fr)}.desks,.groups,.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.floor{padding:14px 12px}.card{padding:14px}.kpis .hero .big{font-size:32px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><div><h1>D5 paper trading</h1><p class="muted" id="asof">Loading</p></div><p class="muted" id="next"></p></div>
+<div id="alerts"></div>
+<div class="kpis" id="kpis"></div>
+
+<section class="floor" id="floor" aria-label="Agents">
+ <div><div class="fhead"><h2>The agents</h2><span class="badge" id="badge"><i></i><span>Connecting</span></span></div><div class="desks" id="desks"></div></div>
+ <div class="feed"><h3>Activity log</h3><ol id="feed"></ol></div>
+</section>
+
+<div class="top" style="margin:44px 0 0"><h2 style="margin:0">Performance</h2><div class="seg" id="seg"><button data-v="paper">Paper book</button><button data-v="replay">Past-price replay</button></div></div>
+<div class="card" style="margin-top:10px"><p class="muted" id="pnote"></p><div class="legend" id="plegend"></div><div class="chart" id="perf"></div><div id="pstats"></div></div>
+
+<h2>The five groups</h2><p class="muted">Each has its own cash, slots and rules. A green gate means the Nifty 500 is above at least one of the group's two averages.</p>
+<div class="groups" id="groups"></div>
+
+<h2>Breakout radar</h2><p class="muted" id="rnote"></p>
+<div class="card"><div class="chart" id="radar"></div><details><summary>Show as a table</summary><div class="scroll" id="watch"></div></details></div>
+
+<h2 id="oh">Next orders</h2><div class="card scroll" id="orders" style="margin-top:10px"></div>
+<h2>Holdings</h2><p class="muted" id="hnote"></p><div class="card scroll" id="hold"></div>
+
+<div class="two" style="margin-top:44px"><div><h2 style="margin-top:0">Today's retests</h2><div class="card scroll" id="dec" style="margin-top:10px"></div></div>
+<div><h2 style="margin-top:0">Self-improvement</h2><div class="card scroll" id="lab" style="margin-top:10px"></div></div></div>
+<h2>Recent trades</h2><div class="card scroll" id="trades" style="margin-top:10px"></div>
+<footer id="foot"></footer>
+</main>
+<script>
+const $ = id => document.getElementById(id), IST = 330 * 6e4, NS = "http://www.w3.org/2000/svg";
+const el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; };
+const sv = (t, a, x) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (x != null) e.textContent = x; return e; };
+const inr = x => (x < 0 ? "-" : "") + "₹" + Math.abs(Math.round(x)).toLocaleString("en-IN");
+const num = x => x == null ? "–" : Number(x).toLocaleString("en-IN", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const pct = (x, d = 1) => x == null ? "–" : (x > 0 ? "+" : "") + (x * 100).toFixed(d) + "%";
+const day = s => s ? new Date(s + "T00:00:00").toLocaleDateString("en-IN", {day: "numeric", month: "short", year: "numeric"}) : "–";
+const short = s => new Date(s + "T00:00:00").toLocaleDateString("en-IN", {day: "numeric", month: "short"});
+const when = t => new Date(t).toLocaleString("en-IN", {timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit"});
+const tone = x => x > 5e-4 ? "up" : x < -5e-4 ? "down" : "";
+let D, L = null, S = null, view = null, demo = -1, demoT = 0;
+
+function table(box, cols, rows, empty) {
+  box.replaceChildren();
+  if (!rows.length) return box.append(el("p", empty, "muted"));
+  const t = el("table"), h = el("tr");
+  cols.forEach(c => h.append(el("th", c[0], c[2] ? "n" : ""))); t.append(h);
+  rows.forEach(r => { const tr = el("tr"); cols.forEach(c => tr.append(el("td", c[1](r), (c[2] ? "n " : "") + (c[3] ? c[3](r) : "")))); t.append(tr); });
+  box.append(t);
+}
+
+// ---------------------------------------------------------------- agents
+const ICON = {collector: "M-4 -3h8M0 -6v7M-3 -1l3 3l3 -3", auditor: "M-4 0l3 3l6 -7", universe: "M-5 -5h4v4h-4zM1 -5h4v4h-4zM-5 1h4v4h-4zM1 1h4v4h-4z", market: "M-5 4v-4M-1.6 4v-8M1.7 4v-5M5 4v-9", scout: "M-5 4l4 -5l2 2l4 -6M2 -5h3v3", hunter: "M-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M0 -6v3M0 3v3M-6 0h3M3 0h3", guard: "M0 -6l5 2v4c0 3 -3 5 -5 6c-2 -1 -5 -3 -5 -6v-4z", trader: "M-5 -2h9M2 -4l2 2l-2 2M5 3h-9M-2 1l-2 2l2 2", reporter: "M-5 -4h10v8h-10zM-5 -4l5 5l5 -5", watcher: "M-6 0c3 -5 9 -5 12 0c-3 5 -9 5 -12 0M-1.5 0a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", improver: "M0 -5a4 4 0 0 1 2 7v2h-4v-2a4 4 0 0 1 2 -7M-1.5 6h3"};
+const HUE = {collector: "#7cc4ff", auditor: "#a5e6b8", universe: "#ffd27a", market: "#ffab8a", scout: "#8fe3dd", hunter: "#ff9fb8", guard: "#c5b8ff", trader: "#ffe07f", reporter: "#9fd0ff", watcher: "#b8f0a0", improver: "#f3b6ff"};
+function bot(id) {
+  const c = HUE[id] || "#9fd0ff", s = sv("svg", {viewBox: "0 0 160 84", class: "bot", "aria-hidden": "true"});
+  s.innerHTML = `<rect x="14" y="72" width="132" height="4" rx="2" fill="#2d4f47"/>
+  <g class="head"><circle class="ant" cx="50" cy="9" r="3" fill="#5b7d74"/><path d="M50 11v7" stroke="#5b7d74" stroke-width="2"/><rect x="30" y="17" width="40" height="27" rx="9" fill="${c}"/><rect x="35" y="23" width="30" height="14" rx="7" fill="#10231f"/><g class="eye" fill="${c}"><circle cx="44" cy="30" r="2.6"/><circle cx="56" cy="30" r="2.6"/></g></g>
+  <path d="M34 72v-14a10 10 0 0 1 10 -10h12a10 10 0 0 1 10 10v14z" fill="${c}" opacity=".82"/><g transform="translate(50 60)" fill="none" stroke="#10231f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[id] || ""}"/></g>
+  <path class="arm" d="M66 58q10 4 14 11" stroke="${c}" stroke-width="5" fill="none" stroke-linecap="round"/><path class="arm r" d="M60 62q14 4 28 8" stroke="${c}" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="76" y="68" width="22" height="4" rx="1.5" fill="#6b8d84"/><rect class="scr" x="98" y="26" width="44" height="34" rx="4" stroke="#4a6f65" stroke-width="2"/><path d="M116 61h8v10h-8z" fill="#4a6f65"/>
+  <rect class="bar" x="104" y="33" width="31" height="4" rx="2"/><rect class="bar b2" x="104" y="41" width="22" height="4" rx="2"/><rect class="bar b3" x="104" y="49" width="27" height="4" rx="2"/>`;
+  return s;
+}
+function nextRun(j, now = Date.now()) {
+  for (let k = 0; k < 40; k++) {
+    const d = new Date(now + IST + k * 864e5), t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), ...j.ist) - IST;
+    if (t > now && (j.days ? j.days.includes(d.getUTCDay()) : d.getUTCDate() === j.date)) return t;
+  }
+}
+const running = () => S && Object.entries(S.jobs).find(([, j]) => j.state === "working" && Date.now() - Date.parse(j.started) < 45 * 6e4);
+function lastRun() {   // steps of the most recent job, for the replay while nobody is working
+  if (!S || !S.log.length) return [];
+  const end = Date.parse(S.log.at(-1).at);
+  return S.log.filter(e => end - Date.parse(e.at) < 40 * 6e4);
+}
+const desks = {};
+function buildDesks() {
+  D.crew.agents.forEach(a => {
+    const c = el("div", null, "desk"), st = el("div", null, "st"), txt = el("p"), sub = el("p", null, "muted");
+    st.append(el("i"), el("span", "")); c.append(bot(a.id), el("h3", a.name), st, txt, sub); c.title = a.does + ". Runs on " + a.by + ".";
+    $("desks").append(c); desks[a.id] = {c, st: st.lastChild, txt, sub, a};
+  });
+  const c = el("div", null, "desk shift"); c.append(el("h3", "Shifts (IST)"));
+  Object.values(D.crew.jobs).forEach(j => { const p = el("p"); p.append(el("b", new Date(Date.UTC(2026, 0, 1, ...j.ist)).toLocaleTimeString("en-IN", {timeZone: "UTC", hour: "numeric", minute: "2-digit"})), el("div", j.name + (j.days ? ", weekdays" : `, day ${j.date}`), "muted")); c.append(p); });
+  $("desks").append(c);
+}
+function agents() {
+  const run = running(), steps = lastRun(), replay = !run && steps.length > 1 && demo >= 0 ? steps[demo % steps.length] : null;
+  $("floor").classList.toggle("replaying", !run);
+  const b = $("badge"), failed = S && Object.values(S.jobs).some(j => j.state === "failed");
+  b.className = "badge " + (run ? "live" : failed ? "bad" : replay ? "replay" : "");
+  b.lastChild.textContent = run ? "Working now: " + D.crew.jobs[run[0]].name.toLowerCase() : replay ? "Replaying the last run, " + when(steps.at(-1).at) : failed ? "The last run failed" : S ? "Waiting for the next run" : "Status unavailable";
+  for (const id in desks) {
+    const k = desks[id], s = S && S.agents[id], on = run ? s && s.state === "working" : replay && replay.agent === id;
+    k.c.className = "desk" + (on ? " on" : s && s.state === "failed" ? " fail" : "");
+    k.st.textContent = on ? (run ? "Working" : "Replay") : s && s.state === "failed" ? "Stopped" : s ? "Done, " + when(s.at) : "Not run yet";
+    k.txt.textContent = on && replay ? replay.text : s ? s.text : k.a.does;
+    k.sub.textContent = s ? "" : "First run " + when(nextRun(D.crew.jobs[k.a.job]));
+  }
+  if (S) $("feed").replaceChildren(...S.log.slice(-60).reverse().map(e => {
+    const li = el("li", null, replay === e ? "now" : ""), n = D.crew.agents.find(a => a.id === e.agent);
+    li.append(el("time", when(e.at)), el("b", (n ? n.name : e.agent) + " "), el("div", e.text)); return li; }));
+  const up = Object.values(D.crew.jobs).map(j => [nextRun(j), j.name]).sort((a, b) => a[0] - b[0])[0], m = Math.round((up[0] - Date.now()) / 6e4);
+  $("next").textContent = `Next: ${up[1].toLowerCase()} ${when(up[0])} (in ${m >= 1440 ? Math.round(m / 1440) + " days" : m >= 60 ? Math.floor(m / 60) + " h " + m % 60 + " min" : m + " min"})`;
+}
+async function get(u, o) { try { const r = await fetch(u, o); return r.ok ? await r.json() : null; } catch (e) { return null; } }
+async function status() {   // GitHub's API shows a push at once; the copy beside this page can lag
+  const was = running();
+  S = await get(`https://api.github.com/repos/${D.repo}/contents/agents.json?ref=live`, {headers: {Accept: "application/vnd.github.raw+json"}, cache: "no-store"}) || await get("agents.json?t=" + Date.now(), {cache: "no-store"}) || S;
+  if (was && !running()) setTimeout(load, 9e4);
+  agents();
+}
+
+// ---------------------------------------------------------------- charts
+function frame(box, H, L_, R) {
+  box.replaceChildren(); const W = Math.max(box.clientWidth, 280), s = sv("svg", {viewBox: `0 0 ${W} ${H}`, height: H, role: "img"}); box.append(s);
+  return {W, H, s, L: L_, R, T: 12, B: 26};
+}
+const ticks = (lo, hi, n) => { const r = (hi - lo) / n, m = 10 ** Math.floor(Math.log10(r)), st = [1, 2, 5, 10].map(k => k * m).find(k => k >= r), o = []; for (let v = Math.ceil(lo / st) * st; v <= hi + 1e-9; v += st) o.push(+v.toFixed(6)); return o; };
+function perf() {
+  const rep = view === "replay" && D.replay, C = rep ? D.replay.curve : [[D.start, 100, 100], ...D.curve.map(r => [r[0], r[1] / D.capital * 100, r[2] / D.book.index0 * 100])];
+  [...$("seg").children].forEach(b => b.setAttribute("aria-pressed", b.dataset.v === view));
+  const m = rep && D.replay.summary;
+  $("pnote").textContent = rep ? `The same engine run over NSE prices from ${day(m.from)} to ${day(m.to)}, after costs and before tax. The rules were chosen with knowledge of these years, so expect less in future.` : "Growth of ₹100 since the paper book started, after costs.";
+  $("plegend").replaceChildren(...[["D5", "var(--paper)"], ["Nifty 500 (price index)", "var(--muted)"]].map(([n, c]) => { const e = el("span"), i = el("i"); i.style.background = c; e.append(i, n); return e; }));
+  $("pstats").replaceChildren();
+  if (rep) table($("pstats"), [["", r => r[0]], ["D5", r => r[1], 1], ["Nifty 500", r => r[2], 1]], [["Yearly return", pct(m.cagr), pct(m.index_cagr)], ["Deepest fall", "-" + (m.max_drawdown * 100).toFixed(1) + "%", "-" + (m.index_drawdown * 100).toFixed(1) + "%"], [`Winning trades, of ${m.closed} closed`, (m.win_rate * 100).toFixed(0) + "%", ""], ["Average win and loss", `${pct(m.avg_win)} / ${pct(m.avg_loss)}`, ""]], "");
+  const box = $("perf");
+  if (C.length < 2) { box.replaceChildren(el("p", `The first point appears after the evening run on ${day(D.next)}. Until then, see the past-price replay.`, "muted")); return; }
+  const f = frame(box, 300, 44, 56), v = C.flatMap(r => [r[1], r[2]]), pad = Math.max(1, (Math.max(...v) - Math.min(...v)) * .06), lo = Math.min(...v) - pad, hi = Math.max(...v) + pad;
+  const x = i => f.L + i / (C.length - 1) * (f.W - f.L - f.R), y = q => f.T + (hi - q) / (hi - lo) * (f.H - f.T - f.B);
+  ticks(lo, hi, 4).forEach(t => f.s.append(sv("line", {x1: f.L, x2: f.W - f.R, y1: y(t), y2: y(t), stroke: "var(--line)"}), sv("text", {x: f.L - 8, y: y(t) + 4, "text-anchor": "end"}, t)));
+  [0, .5, 1].forEach(q => { const i = Math.round(q * (C.length - 1)); f.s.append(sv("text", {x: x(i), y: f.H - 6, "text-anchor": q ? q === 1 ? "end" : "middle" : "start"}, day(C[i][0]))); });
+  [[2, "var(--muted)"], [1, "var(--paper)"]].forEach(([k, c]) => f.s.append(sv("path", {d: C.map((r, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(r[k]).toFixed(1)).join(""), fill: "none", stroke: c, "stroke-width": 2, "stroke-linejoin": "round"})));
+  const e = C.at(-1); [1, 2].forEach(k => f.s.append(sv("text", {x: f.W - f.R + 6, y: y(e[k]) + (Math.abs(y(e[1]) - y(e[2])) < 14 ? (e[k] >= e[3 - k] ? -4 : 12) : 4), class: k === 1 ? "lab" : ""}, e[k].toFixed(0))));
+  const line = sv("line", {y1: f.T, y2: f.H - f.B, stroke: "var(--muted)", visibility: "hidden"}), tip = el("div", null, "tip"); f.s.append(line); box.append(tip);
+  f.s.onpointermove = ev => { const r = f.s.getBoundingClientRect(), i = Math.max(0, Math.min(C.length - 1, Math.round((ev.clientX - r.left - f.L) / (f.W - f.L - f.R) * (C.length - 1)))), c = C[i];
+    line.setAttribute("x1", x(i)); line.setAttribute("x2", x(i)); line.setAttribute("visibility", "visible"); tip.textContent = `${day(c[0])}\nD5 ${c[1].toFixed(1)}\nNifty 500 ${c[2].toFixed(1)}`; tip.style.cssText = `display:block;left:${Math.max(75, Math.min(f.W - 75, x(i)))}px;top:${Math.min(y(c[1]), y(c[2])) + 0}px`; if (Math.min(y(c[1]), y(c[2])) < 80) tip.style.transform = "translate(-50%,20px)"; else tip.style.transform = ""; };
+  f.s.onpointerleave = () => { line.setAttribute("visibility", "hidden"); tip.style.display = "none"; };
+}
+function radar() {
+  const W = D.watch; $("rnote").textContent = `${D.watching} breakouts are being followed. A dip into the shaded band that closes above the breakout level is a retest. A close below the band cancels it.`;
+  table($("watch"), [["Stock", r => r.symbol], ["Broke out", r => day(r.broke)], ["Sessions since", r => r.age, 1], ["Breakout level", r => num(r.H), 1], ["Close", r => num(r.close), 1], ["From level", r => pct(r.away), 1], ["Volume that day", r => r.volx.toFixed(1) + "x", 1]], W, "No live breakouts.");
+  if (!W.length) return $("radar").replaceChildren(el("p", "No live breakouts.", "muted"));
+  const f = frame($("radar"), 320, 48, 16), hi = Math.max(.08, ...W.map(r => r.away)) * 1.08, lo = -.05, x = a => f.L + a / 30 * (f.W - f.L - f.R), y = q => f.T + (hi - q) / (hi - lo) * (f.H - f.T - f.B);
+  f.s.append(sv("rect", {x: f.L, width: f.W - f.L - f.R, y: y(.03), height: y(-.03) - y(.03), fill: "var(--paper)", opacity: .13}));
+  ticks(lo, hi, 5).forEach(t => f.s.append(sv("line", {x1: f.L, x2: f.W - f.R, y1: y(t), y2: y(t), stroke: t ? "var(--line)" : "var(--muted)", "stroke-dasharray": t ? "" : "5 4"}), sv("text", {x: f.L - 8, y: y(t) + 4, "text-anchor": "end"}, t ? pct(t, 0) : "Level")));
+  [0, 10, 20, 30].forEach(a => f.s.append(sv("text", {x: x(a), y: f.H - 6, "text-anchor": a ? a === 30 ? "end" : "middle" : "start"}, a ? a === 30 ? "30 sessions, expires" : a : "Breakout day")));
+  const tip = el("div", null, "tip"), used = W.map(r => [x(r.age) - 6, y(r.away), 12]);
+  W.forEach(r => { const cx = x(r.age), cy = y(r.away), g = sv("circle", {cx, cy, r: 5.5, fill: "var(--paper)", stroke: "var(--card)", "stroke-width": 2}), hit = sv("circle", {cx, cy, r: 14, fill: "transparent"});
+    const w = r.symbol.length * 7.6 + 12, left = cx + w > f.W - f.R, bx = left ? cx - w : cx + 9;
+    if (!used.some(u => Math.abs(u[1] - cy) < 13 && bx < u[0] + u[2] && u[0] < bx + w)) { used.push([bx, cy, w]); f.s.append(sv("text", {x: left ? cx - 9 : cx + 9, y: cy + 4, "text-anchor": left ? "end" : "start", class: "lab"}, r.symbol)); }
+    f.s.append(g, hit);
+    hit.onpointerenter = () => { tip.textContent = `${r.symbol}\nClose ${num(r.close)}, level ${num(r.H)} (${pct(r.away)})\nBroke out ${short(r.broke)} on ${r.volx.toFixed(1)}x volume`; tip.style.cssText = `display:block;left:${Math.max(120, Math.min(f.W - 120, cx))}px;top:${cy}px`; tip.style.transform = cy < 90 ? "translate(-50%,16px)" : ""; };
+    hit.onpointerleave = () => tip.style.display = "none"; });
+  $("radar").append(tip);
+}
+
+// ---------------------------------------------------------------- the rest
+function render() {
+  const b = D.book, r = b.equity / D.capital - 1, n = b.index / b.index0 - 1, share = D.market.counted ? D.market.up / D.market.counted : 0;
+  $("asof").textContent = `Prices to ${day(D.as_of)}. Started ${day(D.start)} with ${inr(D.capital)} of virtual money.`;
+  $("alerts").replaceChildren(); if (D.alerts.length) { const c = el("div", null, "card note"), u = el("ul"); c.append(el("h3", "Needs attention")); D.alerts.forEach(a => u.append(el("li", a))); c.append(u); $("alerts").append(c); }
+  const K = [["Paper value", inr(b.equity), pct(r, 2) + " since the start", tone(r)], ["Nifty 500, same period", pct(n, 2), num(b.index)], ["Positions", D.holdings.length, `${((1 - b.cash / b.equity) * 100).toFixed(0)}% invested`], ["Fall from peak", ((1 - b.equity / b.peak) * 100).toFixed(1) + "%", "peak " + inr(b.peak)], ["Pool above 200-day EMA", (share * 100).toFixed(0) + "%", share > .5 ? "new buys allowed" : "new buys blocked until above 50%", share > .5 ? "up" : "warn"]];
+  $("kpis").replaceChildren(...K.map((k, i) => { const c = el("div", null, "card" + (i ? "" : " hero")), s = el("p", k[2], k[3] || "muted"); s.style.fontSize = "13px"; c.append(el("span", k[0]), el("div", k[1], "big"), s); return c; }));
+  $("groups").replaceChildren(...D.groups.map(g => { const c = el("div", null, "card"), s = el("div", null, "slots"), f = g.filter, nm = {mean_return: "Mean return", score: "Score", volatility: "Volatility"}[f.metric], val = f.metric === "score" ? f.value : +(f.value * 100).toFixed(2) + "%";
+    for (let i = 0; i < g.slots; i++) s.append(el("i", null, i < g.held ? "f" : "")); s.title = `${g.held} of ${g.slots} slots used`;
+    c.append(el("h3", "Group " + g.id), el("div", inr(g.equity), "big"), el("div", pct(g.equity / (g.weight * D.capital) - 1) + " since start", tone(g.equity / (g.weight * D.capital) - 1) || "muted"), s, el("div", g.gate ? "● Gate open" : "■ Gate shut", "gate " + (g.gate ? "up" : "down")));
+    const p = el("p", `${nm} ${f.operator === "<=" ? "at most" : "above"} ${val}. Trail ${+(g.trail * 100).toFixed(1)}%. Averages ${g.sma.join(" and ")} days.`, "muted"); p.style.fontSize = "13px"; c.append(p); return c; }));
+  $("oh").textContent = "Paper orders for the open on " + day(D.next);
+  table($("orders"), [["", o => o.side === "BUY" ? "Buy" : "Sell"], ["Stock", o => o.symbol], ["Group", o => o.group], ["Shares", o => o.qty, 1], ["Last close", o => num(o.price), 1], ["About", o => inr(o.value), 1], ["Why", o => o.reason]], D.orders, share > .5 ? "No orders. No stock passed every check at the last close." : "No orders. Market breadth is too weak for new buys, so the book stays in cash.");
+  const lp = L && L.at && Date.parse(L.at) > Date.parse(D.as_of + "T15:30:00+05:30") ? L.prices : null;
+  $("hnote").textContent = !D.holdings.length ? "" : (lp ? `Live prices from ${when(L.at)}. ` : "") + "Room is how far the last close is above the level that would trigger a sale.";
+  table($("hold"), [["Stock", h => h.symbol], ["Group", h => h.group], ["Bought", h => day(h.entry_date)], ["Entry", h => num(h.entry), 1], ["Close", h => num(h.last), 1], ...(lp ? [["Live", h => num(lp[h.symbol] && lp[h.symbol].ltp), 1]] : []), ["Value", h => inr(h.value), 1], ["Result", h => pct(h.pnl_pct), 1, h => tone(h.pnl_pct)], ["Exit level", h => num(Math.max(h.trail, h.ema200)), 1], ["Room", h => h.exit ? "–" : pct(h.room), 1, h => !h.exit && h.room < .03 ? "warn" : ""], ["Status", h => h.exit ? "Selling: " + h.exit : "Hold, nearest is the " + h.nearest]], D.holdings, "Nothing held yet. The book started in cash and waits for its first qualifying retest.");
+  const by = {}; D.decisions.forEach(d => (by[d.symbol] = by[d.symbol] || []).push(d));
+  table($("dec"), [["Stock", d => d[0].symbol], ["Broke out", d => short(d[0].broke)], ["Decision", d => { const g = d.filter(q => q.decision === "ENTRY CANDIDATE").map(q => q.group); return g.length ? "Entry candidate in " + g.join(", ") : d[0].decision === "DATA REQUIRED" ? "Data required" : "Skip"; }, 0, d => d.some(q => q.decision === "ENTRY CANDIDATE") ? "up" : ""], ["Why", d => (d.find(q => q.decision === "ENTRY CANDIDATE") || d[0]).why]], Object.values(by), "No first retests today.");
+  const lab = $("lab"), t = el("div"); lab.replaceChildren(el("p", "The Improver reviews results every month. It can start one new rule on its own separate paper book. The main book only changes when the owner approves."), t);
+  table(t, [["Test", x => x.id], ["Change", x => Object.entries(x.set).map(([k, v]) => `${k} = ${JSON.stringify(v)}`).join(", ")], ["Result", x => pct(x.equity / D.capital - 1), 1, x => tone(x.equity / D.capital - 1)], ["Since", x => day(x.start)]], D.tests, "No tests running yet. The first review is on " + when(nextRun(D.crew.jobs.improve)).replace(/,.*/, "") + ".");
+  D.improvements.slice(0, 6).forEach(i => lab.append(el("p", `${day(i.date)}: ${i.id} ${i.event}. ${i.why}`, "muted")));
+  table($("trades"), [["Date", x => day(x.date)], ["", x => x.side === "BUY" ? "Buy" : "Sell"], ["Stock", x => x.symbol], ["Group", x => x.group], ["Shares", x => x.qty, 1], ["Price", x => num(x.price), 1], ["Result", x => x.pnl_pct == null ? "" : pct(x.pnl_pct), 1, x => tone(x.pnl_pct || 0)], ["Reason", x => x.reason]], D.trades, "No trades yet.");
+  $("foot").replaceChildren(el("p", `Simulated trades with virtual money. No real orders are placed. Every buy and sale is charged ${+(D.cost * 100).toFixed(2)}% for taxes, fees and slippage. Not investment advice.`)); const a = el("a", "Code, rules and full ledger on GitHub"); a.href = "https://github.com/" + D.repo; $("foot").append(a);
+  view = view || (D.curve.length || !D.replay ? "paper" : "replay"); perf(); radar();
+}
+async function load() {
+  const d = await get("data.json?t=" + Date.now(), {cache: "no-store"}); if (!d) { if (!D) $("asof").textContent = "The data file could not be loaded. Try again in a minute."; return; }
+  const first = !D; D = d; L = await get("live.json?t=" + Date.now(), {cache: "no-store"}); if (first) { buildDesks(); agents(); } render(); await status();
+}
+$("seg").onclick = e => { if (e.target.dataset.v) { view = e.target.dataset.v; perf(); } };
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => D && (perf(), radar()), 150); });
+load().then(() => { if (!D) return;
+  setInterval(() => { if (!document.hidden) status(); }, 9e4); setInterval(() => { if (!document.hidden) load(); }, 9e5);
+  const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  if (!still) setInterval(() => { if (!document.hidden && !running()) { demo++; agents(); } }, 3200); });
+</script>
+</body>
+</html>

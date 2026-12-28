@@ -1,0 +1,5 @@
+# NSE price files are downloaded by each run and are not republished here
+data/daily/
+out/
+__pycache__/
+.pytest_cache/
