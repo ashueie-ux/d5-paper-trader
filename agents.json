@@ -36,6 +36,11 @@
    "state": "done",
    "text": "3 first retests today, 0 qualify for at least one group",
    "at": "2026-12-28T14:16:36Z"
+  },
+  "guard": {
+   "state": "done",
+   "text": "0 positions checked, 0 to sell at the next open",
+   "at": "2026-12-28T14:16:39Z"
   }
  },
  "log": [
@@ -122,6 +127,12 @@
    "agent": "hunter",
    "state": "done",
    "text": "3 first retests today, 0 qualify for at least one group"
+  },
+  {
+   "at": "2026-12-28T14:16:39Z",
+   "agent": "guard",
+   "state": "done",
+   "text": "0 positions checked, 0 to sell at the next open"
   }
  ]
 }
