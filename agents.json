@@ -13,9 +13,9 @@
    "at": "2026-12-28T14:15:46Z"
   },
   "auditor": {
-   "state": "working",
-   "text": "Cross-checked 8 closes with the NSE connector, 0 differ",
-   "at": "2026-12-28T14:16:22Z"
+   "state": "done",
+   "text": "Data for 28 Dec 2026 accepted",
+   "at": "2026-12-28T14:16:27Z"
   }
  },
  "log": [
@@ -72,6 +72,12 @@
    "agent": "auditor",
    "state": "working",
    "text": "Cross-checked 8 closes with the NSE connector, 0 differ"
+  },
+  {
+   "at": "2026-12-28T14:16:27Z",
+   "agent": "auditor",
+   "state": "done",
+   "text": "Data for 28 Dec 2026 accepted"
   }
  ]
 }
