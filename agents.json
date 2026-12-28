@@ -26,6 +26,11 @@
    "state": "done",
    "text": "41% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E",
    "at": "2026-12-28T14:16:32Z"
+  },
+  "scout": {
+   "state": "done",
+   "text": "5 new breakouts today, 22 being followed",
+   "at": "2026-12-28T14:16:34Z"
   }
  },
  "log": [
@@ -100,6 +105,12 @@
    "agent": "market",
    "state": "done",
    "text": "41% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E"
+  },
+  {
+   "at": "2026-12-28T14:16:34Z",
+   "agent": "scout",
+   "state": "done",
+   "text": "5 new breakouts today, 22 being followed"
   }
  ]
 }
