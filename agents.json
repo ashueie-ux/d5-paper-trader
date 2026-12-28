@@ -16,6 +16,11 @@
    "state": "done",
    "text": "Data for 28 Dec 2026 accepted",
    "at": "2026-12-28T14:16:27Z"
+  },
+  "universe": {
+   "state": "done",
+   "text": "New pool of 500 stocks from 1 Jul 2026, 61 of them new",
+   "at": "2026-12-28T14:16:30Z"
   }
  },
  "log": [
@@ -78,6 +83,12 @@
    "agent": "auditor",
    "state": "done",
    "text": "Data for 28 Dec 2026 accepted"
+  },
+  {
+   "at": "2026-12-28T14:16:30Z",
+   "agent": "universe",
+   "state": "done",
+   "text": "New pool of 500 stocks from 1 Jul 2026, 61 of them new"
   }
  ]
 }
