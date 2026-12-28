@@ -31,6 +31,11 @@
    "state": "done",
    "text": "5 new breakouts today, 22 being followed",
    "at": "2026-12-28T14:16:34Z"
+  },
+  "hunter": {
+   "state": "done",
+   "text": "3 first retests today, 0 qualify for at least one group",
+   "at": "2026-12-28T14:16:36Z"
   }
  },
  "log": [
@@ -111,6 +116,12 @@
    "agent": "scout",
    "state": "done",
    "text": "5 new breakouts today, 22 being followed"
+  },
+  {
+   "at": "2026-12-28T14:16:36Z",
+   "agent": "hunter",
+   "state": "done",
+   "text": "3 first retests today, 0 qualify for at least one group"
   }
  ]
 }
