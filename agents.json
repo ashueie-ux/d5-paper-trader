@@ -21,6 +21,11 @@
    "state": "done",
    "text": "New pool of 500 stocks from 1 Jul 2026, 61 of them new",
    "at": "2026-12-28T14:16:30Z"
+  },
+  "market": {
+   "state": "done",
+   "text": "41% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E",
+   "at": "2026-12-28T14:16:32Z"
   }
  },
  "log": [
@@ -89,6 +94,12 @@
    "agent": "universe",
    "state": "done",
    "text": "New pool of 500 stocks from 1 Jul 2026, 61 of them new"
+  },
+  {
+   "at": "2026-12-28T14:16:32Z",
+   "agent": "market",
+   "state": "done",
+   "text": "41% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E"
   }
  ]
 }
