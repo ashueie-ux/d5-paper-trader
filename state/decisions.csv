@@ -1,0 +1,16 @@
+book,date,symbol,group,decision,H,broke,why,close,r126,mean,vol,score
+D5,2026-12-28,ARIS,A,SKIP,169.95,2026-11-25,"not in the 500-stock pool; breadth 203/499, needs more than 50%",188.28,0.64811,0.48739,0.03607,13.51261
+D5,2026-12-28,ARIS,B,SKIP,169.95,2026-11-25,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 16.0",188.28,0.64811,0.48739,0.03607,13.51261
+D5,2026-12-28,ARIS,C,SKIP,169.95,2026-11-25,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 18.0",188.28,0.64811,0.48739,0.03607,13.51261
+D5,2026-12-28,ARIS,D,SKIP,169.95,2026-11-25,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.0275",188.28,0.64811,0.48739,0.03607,13.51261
+D5,2026-12-28,ARIS,E,SKIP,169.95,2026-11-25,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.025",188.28,0.64811,0.48739,0.03607,13.51261
+D5,2026-12-28,BELRISE,A,SKIP,288.6,2026-12-24,"breadth 203/499, needs more than 50%; mean return not > 0.3",289.56,0.1787,0.18361,0.03013,6.09419
+D5,2026-12-28,BELRISE,B,SKIP,288.6,2026-12-24,"breadth 203/499, needs more than 50%; score not > 16.0",289.56,0.1787,0.18361,0.03013,6.09419
+D5,2026-12-28,BELRISE,C,SKIP,288.6,2026-12-24,"breadth 203/499, needs more than 50%; score not > 18.0",289.56,0.1787,0.18361,0.03013,6.09419
+D5,2026-12-28,BELRISE,D,SKIP,288.6,2026-12-24,"breadth 203/499, needs more than 50%; volatility not <= 0.0275",289.56,0.1787,0.18361,0.03013,6.09419
+D5,2026-12-28,BELRISE,E,SKIP,288.6,2026-12-24,"breadth 203/499, needs more than 50%; volatility not <= 0.025",289.56,0.1787,0.18361,0.03013,6.09419
+D5,2026-12-28,TCPLPACK,A,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%",4807.1,0.60381,0.39409,0.03014,13.07601
+D5,2026-12-28,TCPLPACK,B,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 16.0",4807.1,0.60381,0.39409,0.03014,13.07601
+D5,2026-12-28,TCPLPACK,C,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 18.0",4807.1,0.60381,0.39409,0.03014,13.07601
+D5,2026-12-28,TCPLPACK,D,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.0275",4807.1,0.60381,0.39409,0.03014,13.07601
+D5,2026-12-28,TCPLPACK,E,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.025",4807.1,0.60381,0.39409,0.03014,13.07601

@@ -1,0 +1,38 @@
+{
+ "id": "D5",
+ "capital": 1000000,
+ "start": "2026-12-28",
+ "last_date": "2026-12-28",
+ "peak": 1000000.0,
+ "equity": 1000000.0,
+ "applied": [],
+ "groups": {
+  "A": {
+   "cash": 50000.0,
+   "equity": 50000.0,
+   "positions": {}
+  },
+  "B": {
+   "cash": 200000.0,
+   "equity": 200000.0,
+   "positions": {}
+  },
+  "C": {
+   "cash": 150000.0,
+   "equity": 150000.0,
+   "positions": {}
+  },
+  "D": {
+   "cash": 150000.0,
+   "equity": 150000.0,
+   "positions": {}
+  },
+  "E": {
+   "cash": 450000.0,
+   "equity": 450000.0,
+   "positions": {}
+  }
+ },
+ "set": {},
+ "decided": "2026-12-28"
+}

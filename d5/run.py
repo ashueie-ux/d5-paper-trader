@@ -155,8 +155,8 @@ def fetch():
     write(OUT / "notes.json", notes)
     say("auditor", "working", f"{len(rows)} corporate actions applied, {len(auto)} unexplained jumps adjusted, {len(ask)} waiting for a decision")
     sig = signals(D.load(), rules_for(books()[0]), read(STATE / "pools.json", {}))
-    cands, _ = sig.decide(len(p.dates) - 1)
-    todo = sorted(set(mine) | {c["symbol"] for v in cands.values() for c in v})
+    T = len(p.dates) - 1
+    todo = list(dict.fromkeys([*mine, *(x["symbol"] for x in sig.retests.get(T, [])), *(x["symbol"] for x in sig.setups if x["broke"] == T)]))
     if todo:
         print(f"VERIFY closes for {p.dates[-1]}: {' '.join(todo[:50])}")
 
