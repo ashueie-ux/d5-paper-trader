@@ -6,6 +6,19 @@
    "finished": null
   }
  },
- "agents": {},
- "log": []
+ "agents": {
+  "collector": {
+   "state": "working",
+   "text": "Downloading NSE daily files",
+   "at": "2026-12-28T14:14:31Z"
+  }
+ },
+ "log": [
+  {
+   "at": "2026-12-28T14:14:31Z",
+   "agent": "collector",
+   "state": "working",
+   "text": "Downloading NSE daily files"
+  }
+ ]
 }
