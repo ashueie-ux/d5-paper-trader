@@ -23,9 +23,9 @@
    "at": "2026-12-29T13:39:42Z"
   },
   "auditor": {
-   "state": "done",
-   "text": "Data for 28 Dec 2026 accepted",
-   "at": "2026-12-28T14:16:27Z"
+   "state": "working",
+   "text": "Checking completeness, splits and price jumps",
+   "at": "2026-12-29T13:39:45Z"
   },
   "universe": {
    "state": "done",
@@ -200,6 +200,12 @@
    "agent": "collector",
    "state": "done",
    "text": "2,654 stocks for 29 Dec 2026, 743 sessions of history"
+  },
+  {
+   "at": "2026-12-29T13:39:45Z",
+   "agent": "auditor",
+   "state": "working",
+   "text": "Checking completeness, splits and price jumps"
   }
  ]
 }
