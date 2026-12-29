@@ -23,9 +23,9 @@
    "at": "2026-12-29T13:39:42Z"
   },
   "auditor": {
-   "state": "working",
-   "text": "Cross-checked 9 closes with the NSE connector, 0 differ",
-   "at": "2026-12-29T13:40:07Z"
+   "state": "done",
+   "text": "Data for 29 Dec 2026 accepted",
+   "at": "2026-12-29T13:40:12Z"
   },
   "universe": {
    "state": "done",
@@ -218,6 +218,12 @@
    "agent": "auditor",
    "state": "working",
    "text": "Cross-checked 9 closes with the NSE connector, 0 differ"
+  },
+  {
+   "at": "2026-12-29T13:40:12Z",
+   "agent": "auditor",
+   "state": "done",
+   "text": "Data for 29 Dec 2026 accepted"
   }
  ]
 }
