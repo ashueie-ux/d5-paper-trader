@@ -4,6 +4,11 @@
    "state": "done",
    "started": "2026-12-28T14:14:28Z",
    "finished": "2026-12-28T14:16:49Z"
+  },
+  "open": {
+   "state": "working",
+   "started": "2026-12-29T04:08:45Z",
+   "finished": null
   }
  },
  "agents": {
