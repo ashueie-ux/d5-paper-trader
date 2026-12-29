@@ -14,3 +14,18 @@ D5,2026-12-28,TCPLPACK,B,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; brea
 D5,2026-12-28,TCPLPACK,C,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 18.0",4807.1,0.60381,0.39409,0.03014,13.07601
 D5,2026-12-28,TCPLPACK,D,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.0275",4807.1,0.60381,0.39409,0.03014,13.07601
 D5,2026-12-28,TCPLPACK,E,SKIP,4735.1,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.025",4807.1,0.60381,0.39409,0.03014,13.07601
+D5,2026-12-29,GALAPREC,A,SKIP,1438.5,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%",1483.3,0.39107,0.34124,0.03387,10.07633
+D5,2026-12-29,GALAPREC,B,SKIP,1438.5,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 16.0",1483.3,0.39107,0.34124,0.03387,10.07633
+D5,2026-12-29,GALAPREC,C,SKIP,1438.5,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 18.0",1483.3,0.39107,0.34124,0.03387,10.07633
+D5,2026-12-29,GALAPREC,D,SKIP,1438.5,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.0275",1483.3,0.39107,0.34124,0.03387,10.07633
+D5,2026-12-29,GALAPREC,E,SKIP,1438.5,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.025",1483.3,0.39107,0.34124,0.03387,10.07633
+D5,2026-12-29,TOTAL,A,SKIP,86.49,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%",88.58,0.75859,0.50433,0.02635,19.13984
+D5,2026-12-29,TOTAL,B,SKIP,86.49,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%",88.58,0.75859,0.50433,0.02635,19.13984
+D5,2026-12-29,TOTAL,C,SKIP,86.49,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%",88.58,0.75859,0.50433,0.02635,19.13984
+D5,2026-12-29,TOTAL,D,SKIP,86.49,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%",88.58,0.75859,0.50433,0.02635,19.13984
+D5,2026-12-29,TOTAL,E,SKIP,86.49,2026-12-24,"not in the 500-stock pool; breadth 203/499, needs more than 50%; volatility not <= 0.025",88.58,0.75859,0.50433,0.02635,19.13984
+D5,2026-12-29,HARSHA,A,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; mean return not > 0.3",535.15,0.30572,0.23196,0.02444,9.49081
+D5,2026-12-29,HARSHA,B,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 16.0",535.15,0.30572,0.23196,0.02444,9.49081
+D5,2026-12-29,HARSHA,C,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 18.0",535.15,0.30572,0.23196,0.02444,9.49081
+D5,2026-12-29,HARSHA,D,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%",535.15,0.30572,0.23196,0.02444,9.49081
+D5,2026-12-29,HARSHA,E,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%",535.15,0.30572,0.23196,0.02444,9.49081
