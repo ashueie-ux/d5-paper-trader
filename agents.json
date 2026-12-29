@@ -29,8 +29,8 @@
   },
   "universe": {
    "state": "done",
-   "text": "New pool of 500 stocks from 1 Jul 2026, 61 of them new",
-   "at": "2026-12-28T14:16:30Z"
+   "text": "500 stocks, chosen on 1 Jul 2026. Next refresh in January",
+   "at": "2026-12-29T13:40:15Z"
   },
   "market": {
    "state": "done",
@@ -224,6 +224,12 @@
    "agent": "auditor",
    "state": "done",
    "text": "Data for 29 Dec 2026 accepted"
+  },
+  {
+   "at": "2026-12-29T13:40:15Z",
+   "agent": "universe",
+   "state": "done",
+   "text": "500 stocks, chosen on 1 Jul 2026. Next refresh in January"
   }
  ]
 }
