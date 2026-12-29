@@ -18,9 +18,9 @@
  },
  "agents": {
   "collector": {
-   "state": "done",
-   "text": "2,665 stocks for 28 Dec 2026, 742 sessions of history",
-   "at": "2026-12-28T14:15:46Z"
+   "state": "working",
+   "text": "Downloading NSE daily files",
+   "at": "2026-12-29T13:38:53Z"
   },
   "auditor": {
    "state": "done",
@@ -188,6 +188,12 @@
    "agent": "watcher",
    "state": "done",
    "text": "Midday: 0 live prices from no source"
+  },
+  {
+   "at": "2026-12-29T13:38:53Z",
+   "agent": "collector",
+   "state": "working",
+   "text": "Downloading NSE daily files"
   }
  ]
 }
