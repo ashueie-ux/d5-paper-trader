@@ -223,7 +223,7 @@ def close():
     saved = read(STATE / "plan.json", {})
     for b in books():
         rules, s = rules_for(b), load_book(b, cfg)
-        x = sig if b is lead else signals(p, rules, pools)
+        x = sig if b["id"] == lead["id"] else signals(p, rules, pools)
         ren = D.rename_map(s["last_date"], D.read_renames())
         for G in s["groups"].values():
             G["positions"] = {ren.get(k, k): v for k, v in G["positions"].items()}
@@ -245,9 +245,9 @@ def close():
             log("skips", sk)
             log("equity", [{"date": day, "book": b["id"], "equity": round(s["equity"], 2), "cash": round(sum(G["cash"] for G in s["groups"].values()), 2),
                             "holdings": sum(1 for _ in B.positions(s)), "nifty500": round(float(p.index[t]), 2), **{g: round(s["groups"][g]["equity"], 2) for g in GROUPS}}])
-            if b is lead:
+            if b["id"] == lead["id"]:
                 traded += tr
-        if b is lead:
+        if b["id"] == lead["id"]:
             processed = len(todo)
         cands, records = x.decide(T)
         if not s.get("decided") or s["decided"] < p.dates[T]:
