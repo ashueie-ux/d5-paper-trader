@@ -11,9 +11,9 @@
    "finished": "2026-12-30T04:08:59Z"
   },
   "midday": {
-   "state": "done",
-   "started": "2026-12-29T07:34:38Z",
-   "finished": "2026-12-29T07:35:01Z"
+   "state": "working",
+   "started": "2026-12-30T07:34:51Z",
+   "finished": null
   }
  },
  "agents": {
