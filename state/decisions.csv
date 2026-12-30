@@ -29,3 +29,18 @@ D5,2026-12-29,HARSHA,B,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth
 D5,2026-12-29,HARSHA,C,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%; score not > 18.0",535.15,0.30572,0.23196,0.02444,9.49081
 D5,2026-12-29,HARSHA,D,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%",535.15,0.30572,0.23196,0.02444,9.49081
 D5,2026-12-29,HARSHA,E,SKIP,520.0,2026-12-28,"not in the 500-stock pool; breadth 203/499, needs more than 50%",535.15,0.30572,0.23196,0.02444,9.49081
+D5,2026-12-30,NELCAST,A,SKIP,175.0,2026-12-09,"not in the 500-stock pool; breadth 193/499, needs more than 50%",180.43,0.32825,0.43751,0.04727,9.25468
+D5,2026-12-30,NELCAST,B,SKIP,175.0,2026-12-09,"not in the 500-stock pool; breadth 193/499, needs more than 50%; score not > 16.0",180.43,0.32825,0.43751,0.04727,9.25468
+D5,2026-12-30,NELCAST,C,SKIP,175.0,2026-12-09,"not in the 500-stock pool; breadth 193/499, needs more than 50%; score not > 18.0",180.43,0.32825,0.43751,0.04727,9.25468
+D5,2026-12-30,NELCAST,D,SKIP,175.0,2026-12-09,"not in the 500-stock pool; breadth 193/499, needs more than 50%; volatility not <= 0.0275",180.43,0.32825,0.43751,0.04727,9.25468
+D5,2026-12-30,NELCAST,E,SKIP,175.0,2026-12-09,"not in the 500-stock pool; breadth 193/499, needs more than 50%; volatility not <= 0.025",180.43,0.32825,0.43751,0.04727,9.25468
+D5,2026-12-30,FINEORG,A,SKIP,6727.0,2026-12-24,"not in the 500-stock pool; breadth 193/499, needs more than 50%",6918.0,0.30632,0.32822,0.02615,12.55
+D5,2026-12-30,FINEORG,B,SKIP,6727.0,2026-12-24,"not in the 500-stock pool; breadth 193/499, needs more than 50%; score not > 16.0",6918.0,0.30632,0.32822,0.02615,12.55
+D5,2026-12-30,FINEORG,C,SKIP,6727.0,2026-12-24,"not in the 500-stock pool; breadth 193/499, needs more than 50%; score not > 18.0",6918.0,0.30632,0.32822,0.02615,12.55
+D5,2026-12-30,FINEORG,D,SKIP,6727.0,2026-12-24,"not in the 500-stock pool; breadth 193/499, needs more than 50%",6918.0,0.30632,0.32822,0.02615,12.55
+D5,2026-12-30,FINEORG,E,SKIP,6727.0,2026-12-24,"not in the 500-stock pool; breadth 193/499, needs more than 50%; volatility not <= 0.025",6918.0,0.30632,0.32822,0.02615,12.55
+D5,2026-12-30,UNIVPHOTO,A,SKIP,676.4,2026-12-29,"not in the 500-stock pool; breadth 193/499, needs more than 50%",688.5,0.92345,0.59078,0.02631,22.45685
+D5,2026-12-30,UNIVPHOTO,B,SKIP,676.4,2026-12-29,"not in the 500-stock pool; breadth 193/499, needs more than 50%",688.5,0.92345,0.59078,0.02631,22.45685
+D5,2026-12-30,UNIVPHOTO,C,SKIP,676.4,2026-12-29,"not in the 500-stock pool; breadth 193/499, needs more than 50%",688.5,0.92345,0.59078,0.02631,22.45685
+D5,2026-12-30,UNIVPHOTO,D,SKIP,676.4,2026-12-29,"not in the 500-stock pool; breadth 193/499, needs more than 50%",688.5,0.92345,0.59078,0.02631,22.45685
+D5,2026-12-30,UNIVPHOTO,E,SKIP,676.4,2026-12-29,"not in the 500-stock pool; breadth 193/499, needs more than 50%; volatility not <= 0.025",688.5,0.92345,0.59078,0.02631,22.45685
