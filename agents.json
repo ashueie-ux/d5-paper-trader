@@ -34,8 +34,8 @@
   },
   "market": {
    "state": "done",
-   "text": "41% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E",
-   "at": "2026-12-29T13:40:17Z"
+   "text": "39% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E",
+   "at": "2026-12-30T13:40:41Z"
   },
   "scout": {
    "state": "done",
@@ -326,6 +326,12 @@
    "agent": "universe",
    "state": "done",
    "text": "500 stocks, chosen on 1 Jul 2026. Next refresh in January"
+  },
+  {
+   "at": "2026-12-30T13:40:41Z",
+   "agent": "market",
+   "state": "done",
+   "text": "39% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E"
   }
  ]
 }
