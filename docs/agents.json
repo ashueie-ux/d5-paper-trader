@@ -6,9 +6,9 @@
    "finished": "2026-12-29T13:42:02Z"
   },
   "open": {
-   "state": "done",
-   "started": "2026-12-29T04:08:45Z",
-   "finished": "2026-12-29T04:09:05Z"
+   "state": "working",
+   "started": "2026-12-30T04:08:40Z",
+   "finished": null
   },
   "midday": {
    "state": "done",
@@ -64,8 +64,8 @@
   },
   "watcher": {
    "state": "done",
-   "text": "Midday: 0 live prices from no source",
-   "at": "2026-12-29T07:34:44Z"
+   "text": "After the open: 0 live prices from no source",
+   "at": "2026-12-30T04:08:48Z"
   }
  },
  "log": [
@@ -272,6 +272,12 @@
    "agent": "reporter",
    "state": "done",
    "text": "Dashboard and report ready for 29 Dec 2026"
+  },
+  {
+   "at": "2026-12-30T04:08:48Z",
+   "agent": "watcher",
+   "state": "done",
+   "text": "After the open: 0 live prices from no source"
   }
  ]
 }
