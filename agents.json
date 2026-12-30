@@ -25,42 +25,42 @@
   "auditor": {
    "state": "done",
    "text": "Data for 30 Dec 2026 accepted",
-   "at": "2026-12-30T13:40:36Z"
+   "at": "2026-12-30T13:40:37Z"
   },
   "universe": {
    "state": "done",
    "text": "500 stocks, chosen on 1 Jul 2026. Next refresh in January",
-   "at": "2026-12-30T13:40:39Z"
+   "at": "2026-12-30T13:40:42Z"
   },
   "market": {
    "state": "done",
    "text": "39% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E",
-   "at": "2026-12-30T13:40:41Z"
+   "at": "2026-12-30T13:40:46Z"
   },
   "scout": {
    "state": "done",
    "text": "8 new breakouts today, 25 being followed",
-   "at": "2026-12-30T13:40:43Z"
+   "at": "2026-12-30T13:40:51Z"
   },
   "hunter": {
    "state": "done",
    "text": "3 first retests today, 0 qualify for at least one group",
-   "at": "2026-12-30T13:40:46Z"
+   "at": "2026-12-30T13:40:55Z"
   },
   "guard": {
    "state": "done",
    "text": "0 positions checked, 0 to sell at the next open",
-   "at": "2026-12-30T13:40:48Z"
+   "at": "2026-12-29T13:40:24Z"
   },
   "trader": {
    "state": "done",
-   "text": "0 paper trades booked, 0 buys and 0 sales planned for 31 Dec 2026",
-   "at": "2026-12-30T13:40:50Z"
+   "text": "0 paper trades booked, 0 buys and 0 sales planned for 30 Dec 2026",
+   "at": "2026-12-29T13:40:26Z"
   },
   "reporter": {
    "state": "done",
-   "text": "Dashboard and report ready for 30 Dec 2026",
-   "at": "2026-12-30T13:40:54Z"
+   "text": "Dashboard and report ready for 29 Dec 2026",
+   "at": "2026-12-29T13:40:30Z"
   },
   "watcher": {
    "state": "done",
@@ -316,58 +316,34 @@
    "text": "Cross-checked 11 closes with the NSE connector, 1 differ"
   },
   {
-   "at": "2026-12-30T13:40:36Z",
+   "at": "2026-12-30T13:40:37Z",
    "agent": "auditor",
    "state": "done",
    "text": "Data for 30 Dec 2026 accepted"
   },
   {
-   "at": "2026-12-30T13:40:39Z",
+   "at": "2026-12-30T13:40:42Z",
    "agent": "universe",
    "state": "done",
    "text": "500 stocks, chosen on 1 Jul 2026. Next refresh in January"
   },
   {
-   "at": "2026-12-30T13:40:41Z",
+   "at": "2026-12-30T13:40:46Z",
    "agent": "market",
    "state": "done",
    "text": "39% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E"
   },
   {
-   "at": "2026-12-30T13:40:43Z",
+   "at": "2026-12-30T13:40:51Z",
    "agent": "scout",
    "state": "done",
    "text": "8 new breakouts today, 25 being followed"
   },
   {
-   "at": "2026-12-30T13:40:46Z",
+   "at": "2026-12-30T13:40:55Z",
    "agent": "hunter",
    "state": "done",
    "text": "3 first retests today, 0 qualify for at least one group"
-  },
-  {
-   "at": "2026-12-30T13:40:48Z",
-   "agent": "guard",
-   "state": "done",
-   "text": "0 positions checked, 0 to sell at the next open"
-  },
-  {
-   "at": "2026-12-30T13:40:50Z",
-   "agent": "trader",
-   "state": "done",
-   "text": "0 paper trades booked, 0 buys and 0 sales planned for 31 Dec 2026"
-  },
-  {
-   "at": "2026-12-30T13:40:52Z",
-   "agent": "reporter",
-   "state": "working",
-   "text": "Writing the dashboard and the email"
-  },
-  {
-   "at": "2026-12-30T13:40:54Z",
-   "agent": "reporter",
-   "state": "done",
-   "text": "Dashboard and report ready for 30 Dec 2026"
   }
  ]
 }
