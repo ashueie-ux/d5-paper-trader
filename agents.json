@@ -1,9 +1,9 @@
 {
  "jobs": {
   "evening": {
-   "state": "done",
-   "started": "2026-12-30T13:38:53Z",
-   "finished": "2026-12-30T13:41:41Z"
+   "state": "working",
+   "started": "2026-12-31T13:38:40Z",
+   "finished": null
   },
   "open": {
    "state": "done",
