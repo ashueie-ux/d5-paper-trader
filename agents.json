@@ -44,8 +44,8 @@
   },
   "hunter": {
    "state": "done",
-   "text": "3 first retests today, 0 qualify for at least one group",
-   "at": "2026-12-30T13:40:55Z"
+   "text": "5 first retests today, 0 qualify for at least one group",
+   "at": "2026-12-31T13:40:27Z"
   },
   "guard": {
    "state": "done",
@@ -434,6 +434,12 @@
    "agent": "scout",
    "state": "done",
    "text": "1 new breakouts today, 19 being followed"
+  },
+  {
+   "at": "2026-12-31T13:40:27Z",
+   "agent": "hunter",
+   "state": "done",
+   "text": "5 first retests today, 0 qualify for at least one group"
   }
  ]
 }
