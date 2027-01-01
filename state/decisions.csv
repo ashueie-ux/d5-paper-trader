@@ -69,3 +69,28 @@ D5,2026-12-31,SONACOMS,B,SKIP,1016.45,2026-12-30,"breadth 201/499, needs more th
 D5,2026-12-31,SONACOMS,C,SKIP,1016.45,2026-12-30,"breadth 201/499, needs more than 50%",1034.0,0.66936,0.46853,0.0205,22.85475
 D5,2026-12-31,SONACOMS,D,SKIP,1016.45,2026-12-30,"breadth 201/499, needs more than 50%",1034.0,0.66936,0.46853,0.0205,22.85475
 D5,2026-12-31,SONACOMS,E,SKIP,1016.45,2026-12-30,"breadth 201/499, needs more than 50%",1034.0,0.66936,0.46853,0.0205,22.85475
+D5,2027-01-01,SETL,A,SKIP,477.55,2026-12-17,"breadth 226/479, needs more than 50%",527.25,0.77795,0.51249,0.03725,13.75853
+D5,2027-01-01,SETL,B,SKIP,477.55,2026-12-17,"breadth 226/479, needs more than 50%; score not > 16.0",527.25,0.77795,0.51249,0.03725,13.75853
+D5,2027-01-01,SETL,C,SKIP,477.55,2026-12-17,"breadth 226/479, needs more than 50%; score not > 18.0",527.25,0.77795,0.51249,0.03725,13.75853
+D5,2027-01-01,SETL,D,SKIP,477.55,2026-12-17,"breadth 226/479, needs more than 50%; volatility not <= 0.0275",527.25,0.77795,0.51249,0.03725,13.75853
+D5,2027-01-01,SETL,E,SKIP,477.55,2026-12-17,"breadth 226/479, needs more than 50%; volatility not <= 0.025",527.25,0.77795,0.51249,0.03725,13.75853
+D5,2027-01-01,BAJAJHCARE,A,SKIP,498.0,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%",511.1,0.49292,0.52748,0.03866,13.64233
+D5,2027-01-01,BAJAJHCARE,B,SKIP,498.0,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%; score not > 16.0",511.1,0.49292,0.52748,0.03866,13.64233
+D5,2027-01-01,BAJAJHCARE,C,SKIP,498.0,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%; score not > 18.0",511.1,0.49292,0.52748,0.03866,13.64233
+D5,2027-01-01,BAJAJHCARE,D,SKIP,498.0,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%; volatility not <= 0.0275",511.1,0.49292,0.52748,0.03866,13.64233
+D5,2027-01-01,BAJAJHCARE,E,SKIP,498.0,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%; volatility not <= 0.025",511.1,0.49292,0.52748,0.03866,13.64233
+D5,2027-01-01,KRISHANA,A,SKIP,256.61,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%",257.75,0.80624,0.58779,0.02118,27.7544
+D5,2027-01-01,KRISHANA,B,SKIP,256.61,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%",257.75,0.80624,0.58779,0.02118,27.7544
+D5,2027-01-01,KRISHANA,C,SKIP,256.61,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%",257.75,0.80624,0.58779,0.02118,27.7544
+D5,2027-01-01,KRISHANA,D,SKIP,256.61,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%",257.75,0.80624,0.58779,0.02118,27.7544
+D5,2027-01-01,KRISHANA,E,SKIP,256.61,2026-12-29,"not in the 500-stock pool; breadth 226/479, needs more than 50%",257.75,0.80624,0.58779,0.02118,27.7544
+D5,2027-01-01,AETHER,A,SKIP,2112.3,2026-12-30,"breadth 226/479, needs more than 50%",2150.5,0.56696,0.41624,0.02828,14.71897
+D5,2027-01-01,AETHER,B,SKIP,2112.3,2026-12-30,"breadth 226/479, needs more than 50%; score not > 16.0",2150.5,0.56696,0.41624,0.02828,14.71897
+D5,2027-01-01,AETHER,C,SKIP,2112.3,2026-12-30,"breadth 226/479, needs more than 50%; score not > 18.0",2150.5,0.56696,0.41624,0.02828,14.71897
+D5,2027-01-01,AETHER,D,SKIP,2112.3,2026-12-30,"breadth 226/479, needs more than 50%; volatility not <= 0.0275",2150.5,0.56696,0.41624,0.02828,14.71897
+D5,2027-01-01,AETHER,E,SKIP,2112.3,2026-12-30,"breadth 226/479, needs more than 50%; volatility not <= 0.025",2150.5,0.56696,0.41624,0.02828,14.71897
+D5,2027-01-01,SCPL,A,SKIP,997.85,2026-12-31,"not in the 500-stock pool; breadth 226/479, needs more than 50%",1031.2,0.85852,0.74878,0.03127,23.94937
+D5,2027-01-01,SCPL,B,SKIP,997.85,2026-12-31,"not in the 500-stock pool; breadth 226/479, needs more than 50%",1031.2,0.85852,0.74878,0.03127,23.94937
+D5,2027-01-01,SCPL,C,SKIP,997.85,2026-12-31,"not in the 500-stock pool; breadth 226/479, needs more than 50%",1031.2,0.85852,0.74878,0.03127,23.94937
+D5,2027-01-01,SCPL,D,SKIP,997.85,2026-12-31,"not in the 500-stock pool; breadth 226/479, needs more than 50%; volatility not <= 0.0275",1031.2,0.85852,0.74878,0.03127,23.94937
+D5,2027-01-01,SCPL,E,SKIP,997.85,2026-12-31,"not in the 500-stock pool; breadth 226/479, needs more than 50%; volatility not <= 0.025",1031.2,0.85852,0.74878,0.03127,23.94937
