@@ -6,14 +6,14 @@
    "finished": "2026-12-31T13:40:49Z"
   },
   "open": {
-   "state": "working",
+   "state": "done",
    "started": "2027-01-01T04:08:38Z",
-   "finished": null
+   "finished": "2027-01-01T04:08:59Z"
   },
   "midday": {
-   "state": "done",
-   "started": "2026-12-31T07:34:47Z",
-   "finished": "2026-12-31T07:35:07Z"
+   "state": "working",
+   "started": "2027-01-01T07:34:51Z",
+   "finished": null
   }
  },
  "agents": {
@@ -64,8 +64,8 @@
   },
   "watcher": {
    "state": "done",
-   "text": "After the open: 0 live prices from no source",
-   "at": "2027-01-01T04:08:45Z"
+   "text": "Midday: 0 live prices from no source",
+   "at": "2027-01-01T07:35:00Z"
   }
  },
  "log": [
@@ -470,6 +470,12 @@
    "agent": "watcher",
    "state": "done",
    "text": "After the open: 0 live prices from no source"
+  },
+  {
+   "at": "2027-01-01T07:35:00Z",
+   "agent": "watcher",
+   "state": "done",
+   "text": "Midday: 0 live prices from no source"
   }
  ]
 }
