@@ -58,9 +58,9 @@
    "at": "2027-01-01T13:40:44Z"
   },
   "reporter": {
-   "state": "working",
-   "text": "Writing the dashboard and the email",
-   "at": "2027-01-01T13:40:46Z"
+   "state": "done",
+   "text": "Dashboard and report ready for 1 Jan 2027",
+   "at": "2027-01-01T13:40:47Z"
   },
   "watcher": {
    "state": "done",
@@ -524,6 +524,12 @@
    "agent": "reporter",
    "state": "working",
    "text": "Writing the dashboard and the email"
+  },
+  {
+   "at": "2027-01-01T13:40:47Z",
+   "agent": "reporter",
+   "state": "done",
+   "text": "Dashboard and report ready for 1 Jan 2027"
   }
  ]
 }
