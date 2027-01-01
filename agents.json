@@ -18,9 +18,9 @@
  },
  "agents": {
   "collector": {
-   "state": "working",
-   "text": "Downloading NSE daily files",
-   "at": "2027-01-01T13:38:46Z"
+   "state": "done",
+   "text": "2,656 stocks for 1 Jan 2027, 746 sessions of history",
+   "at": "2027-01-01T13:39:33Z"
   },
   "auditor": {
    "state": "done",
@@ -482,6 +482,12 @@
    "agent": "collector",
    "state": "working",
    "text": "Downloading NSE daily files"
+  },
+  {
+   "at": "2027-01-01T13:39:33Z",
+   "agent": "collector",
+   "state": "done",
+   "text": "2,656 stocks for 1 Jan 2027, 746 sessions of history"
   }
  ]
 }
