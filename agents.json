@@ -58,9 +58,9 @@
    "at": "2027-01-01T13:40:11Z"
   },
   "reporter": {
-   "state": "done",
-   "text": "Dashboard and report ready for 31 Dec 2026",
-   "at": "2026-12-31T13:40:36Z"
+   "state": "working",
+   "text": "Writing the dashboard and the email",
+   "at": "2027-01-01T13:40:13Z"
   },
   "watcher": {
    "state": "done",
@@ -548,6 +548,12 @@
    "agent": "trader",
    "state": "done",
    "text": "0 paper trades booked, 0 buys and 0 sales planned for 4 Jan 2027"
+  },
+  {
+   "at": "2027-01-01T13:40:13Z",
+   "agent": "reporter",
+   "state": "working",
+   "text": "Writing the dashboard and the email"
   }
  ]
 }
