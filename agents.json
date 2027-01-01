@@ -1,9 +1,9 @@
 {
  "jobs": {
   "evening": {
-   "state": "working",
-   "started": "2027-01-01T13:38:44Z",
-   "finished": null
+   "state": "done",
+   "started": "2026-12-31T13:38:40Z",
+   "finished": "2026-12-31T13:40:49Z"
   },
   "open": {
    "state": "done",
@@ -11,56 +11,56 @@
    "finished": "2027-01-01T04:08:59Z"
   },
   "midday": {
-   "state": "done",
+   "state": "working",
    "started": "2027-01-01T07:34:51Z",
-   "finished": "2027-01-01T07:35:16Z"
+   "finished": null
   }
  },
  "agents": {
   "collector": {
    "state": "done",
-   "text": "2,656 stocks for 1 Jan 2027, 746 sessions of history",
-   "at": "2027-01-01T13:39:33Z"
+   "text": "2,661 stocks for 31 Dec 2026, 745 sessions of history",
+   "at": "2026-12-31T13:39:38Z"
   },
   "auditor": {
    "state": "done",
    "text": "Data for 1 Jan 2027 accepted",
-   "at": "2027-01-01T13:39:59Z"
+   "at": "2027-01-01T13:40:31Z"
   },
   "universe": {
    "state": "done",
-   "text": "New pool of 500 stocks from 1 Jan 2027, 85 of them new",
-   "at": "2027-01-01T13:40:01Z"
+   "text": "500 stocks, chosen on 1 Jul 2026. Next refresh in January",
+   "at": "2026-12-31T13:40:21Z"
   },
   "market": {
    "state": "done",
-   "text": "47% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E",
-   "at": "2027-01-01T13:40:03Z"
+   "text": "40% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E",
+   "at": "2026-12-31T13:40:23Z"
   },
   "scout": {
    "state": "done",
-   "text": "2 new breakouts today, 15 being followed",
-   "at": "2027-01-01T13:40:05Z"
+   "text": "1 new breakouts today, 19 being followed",
+   "at": "2026-12-31T13:40:25Z"
   },
   "hunter": {
    "state": "done",
    "text": "5 first retests today, 0 qualify for at least one group",
-   "at": "2027-01-01T13:40:07Z"
+   "at": "2026-12-31T13:40:27Z"
   },
   "guard": {
    "state": "done",
    "text": "0 positions checked, 0 to sell at the next open",
-   "at": "2027-01-01T13:40:09Z"
+   "at": "2026-12-31T13:40:30Z"
   },
   "trader": {
    "state": "done",
-   "text": "0 paper trades booked, 0 buys and 0 sales planned for 4 Jan 2027",
-   "at": "2027-01-01T13:40:11Z"
+   "text": "0 paper trades booked, 0 buys and 0 sales planned for 1 Jan 2027",
+   "at": "2026-12-31T13:40:32Z"
   },
   "reporter": {
    "state": "done",
-   "text": "Dashboard and report ready for 1 Jan 2027",
-   "at": "2027-01-01T13:40:15Z"
+   "text": "Dashboard and report ready for 31 Dec 2026",
+   "at": "2026-12-31T13:40:36Z"
   },
   "watcher": {
    "state": "done",
@@ -478,88 +478,10 @@
    "text": "Midday: 0 live prices from no source"
   },
   {
-   "at": "2027-01-01T13:38:46Z",
-   "agent": "collector",
-   "state": "working",
-   "text": "Downloading NSE daily files"
-  },
-  {
-   "at": "2027-01-01T13:39:33Z",
-   "agent": "collector",
-   "state": "done",
-   "text": "2,656 stocks for 1 Jan 2027, 746 sessions of history"
-  },
-  {
-   "at": "2027-01-01T13:39:35Z",
-   "agent": "auditor",
-   "state": "working",
-   "text": "Checking completeness, splits and price jumps"
-  },
-  {
-   "at": "2027-01-01T13:39:39Z",
-   "agent": "auditor",
-   "state": "working",
-   "text": "0 corporate actions applied, 0 unexplained jumps adjusted, 0 waiting for a decision"
-  },
-  {
-   "at": "2027-01-01T13:39:54Z",
-   "agent": "auditor",
-   "state": "working",
-   "text": "Cross-checked 7 closes with the NSE connector, 0 differ"
-  },
-  {
-   "at": "2027-01-01T13:39:59Z",
+   "at": "2027-01-01T13:40:31Z",
    "agent": "auditor",
    "state": "done",
    "text": "Data for 1 Jan 2027 accepted"
-  },
-  {
-   "at": "2027-01-01T13:40:01Z",
-   "agent": "universe",
-   "state": "done",
-   "text": "New pool of 500 stocks from 1 Jan 2027, 85 of them new"
-  },
-  {
-   "at": "2027-01-01T13:40:03Z",
-   "agent": "market",
-   "state": "done",
-   "text": "47% of the pool is above its 200-day EMA. Nifty 500 gate open for A, B, C, D, E"
-  },
-  {
-   "at": "2027-01-01T13:40:05Z",
-   "agent": "scout",
-   "state": "done",
-   "text": "2 new breakouts today, 15 being followed"
-  },
-  {
-   "at": "2027-01-01T13:40:07Z",
-   "agent": "hunter",
-   "state": "done",
-   "text": "5 first retests today, 0 qualify for at least one group"
-  },
-  {
-   "at": "2027-01-01T13:40:09Z",
-   "agent": "guard",
-   "state": "done",
-   "text": "0 positions checked, 0 to sell at the next open"
-  },
-  {
-   "at": "2027-01-01T13:40:11Z",
-   "agent": "trader",
-   "state": "done",
-   "text": "0 paper trades booked, 0 buys and 0 sales planned for 4 Jan 2027"
-  },
-  {
-   "at": "2027-01-01T13:40:13Z",
-   "agent": "reporter",
-   "state": "working",
-   "text": "Writing the dashboard and the email"
-  },
-  {
-   "at": "2027-01-01T13:40:15Z",
-   "agent": "reporter",
-   "state": "done",
-   "text": "Dashboard and report ready for 1 Jan 2027"
   }
  ]
 }
