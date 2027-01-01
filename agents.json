@@ -11,9 +11,9 @@
    "finished": "2027-01-01T04:08:59Z"
   },
   "midday": {
-   "state": "working",
+   "state": "done",
    "started": "2027-01-01T07:34:51Z",
-   "finished": null
+   "finished": "2027-01-01T07:35:16Z"
   }
  },
  "agents": {
